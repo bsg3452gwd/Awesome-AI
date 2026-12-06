@@ -1,4 +1,4 @@
-English | [中文](README.zh.md)
+English | [ä¸­æ–‡](README.zh.md)
 
 # Awesome AI
 
@@ -11,8 +11,8 @@ A curated guide to using and building with AI, covering large language models (L
 > * [AI Art, Audio, and Video](#index--art)
 > * [AI Websites and Tools](#index--tools)
 
-> 🔍 Press Ctrl+F or ⌘F to find a model, tool, or topic on this page.<br>
-> 💡 Bookmark this guide for reference. We update it regularly.
+> ðŸ” Press Ctrl+F or âŒ˜F to find a model, tool, or topic on this page.<br>
+> ðŸ’¡ Bookmark this guide for reference. We update it regularly.
 
 
 
@@ -20,7 +20,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### OpenAI GPT / ChatGPT <a name="gpt"></a>
 
-* GPT stands for *generative pre-trained transformer*. OpenAI’s GPT models understand text and images and can write code. Astra, Sol, Terra, and Luna offer different capabilities at different prices.
+* GPT stands for *generative pre-trained transformer*. OpenAIâ€™s GPT models understand text and images and can write code. Astra, Sol, Terra, and Luna offer different capabilities at different prices.
     * API [quickstart](https://developers.openai.com/api/docs/quickstart) and [pricing](https://developers.openai.com/api/docs/pricing). GPT-6.2 supports tool calling through the Responses API.
     * The OpenAI Agents SDK for [Python](https://github.com/openai/openai-agents-python) and [TypeScript](https://github.com/openai/openai-agents-js) lets you give agents tools, hand off subtasks to other agents, and trace a task from start to finish.
 * The open-weight [gpt-oss](https://openai.com/open-models/) family comes in 20B and 120B parameter sizes. You can run and fine-tune either on your own hardware under the Apache 2.0 license.
@@ -33,18 +33,18 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Claude
 
-* Anthropic’s multimodal AI model families include Haiku, Sonnet, and Opus.
+* Anthropicâ€™s multimodal AI model families include Haiku, Sonnet, and Opus.
 * Website: https://www.anthropic.com/claude
 * Claude web app
 	* [Open Claude](https://claude.ai/) (requires verification with a phone number from outside mainland China).
 	* A free plan is available. Pro costs $20/month.
 * Resources
 	* [API documentation](https://docs.anthropic.com/en/api/getting-started)
-	* [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook) — examples from Anthropic.
+	* [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook) â€” examples from Anthropic.
 
 ### Google Gemini <a name="gemini"></a>
 
-* Google’s natively multimodal models. The [official model list](https://ai.google.dev/gemini-api/docs/models) describes what each can do and when to use it.
+* Googleâ€™s natively multimodal models. The [official model list](https://ai.google.dev/gemini-api/docs/models) describes what each can do and when to use it.
 * Website: https://ai.google.dev/
 * Playgrounds
 	* Google AI Studio: https://makersuite.google.com/
@@ -54,7 +54,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### DeepSeek <a name="deepseek"></a>
 
-* DeepSeek’s models support reasoning, code generation, and tool calling. The API accepts OpenAI- and Anthropic-compatible formats. The Flash model can also describe images, read text in screenshots, and analyze charts.
+* DeepSeekâ€™s models support reasoning, code generation, and tool calling. The API accepts OpenAI- and Anthropic-compatible formats. The Flash model can also describe images, read text in screenshots, and analyze charts.
 * Website: https://www.deepseek.com/
 * API documentation: https://api-docs.deepseek.com/zh-cn/
 	* Vision guide: https://api-docs.deepseek.com/zh-cn/guides/vision/
@@ -71,7 +71,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Moonshot AI / Kimi
 
-* Moonshot AI’s language model is known for handling long inputs of up to 200,000 Chinese characters. An API is available.
+* Moonshot AIâ€™s language model is known for handling long inputs of up to 200,000 Chinese characters. An API is available.
 * Website: https://www.moonshot.cn/
 * API documentation: https://platform.moonshot.cn/
 	* Pricing: https://platform.moonshot.cn/pricing
@@ -80,15 +80,15 @@ A curated guide to using and building with AI, covering large language models (L
 ### More Models and Resources
 
 * More model families from China
-	* [Qwen](https://tongyi.aliyun.com/) — Alibaba Cloud’s model family includes open-source releases.
+	* [Qwen](https://tongyi.aliyun.com/) â€” Alibaba Cloudâ€™s model family includes open-source releases.
 		* Web app: https://tongyi.aliyun.com/qianwen/
 		* The Qwen app includes a Q&A assistant and other AI tools. It can also animate a portrait to make it dance or turn a doodle into a finished image.
 		* API documentation: https://help.aliyun.com/zh/dashscope/developer-reference/api-details
-	* [Baidu ERNIE / ERNIE Bot](https://wenxin.baidu.com/) — Baidu launched its chatbot on March 16, 2023. The ERNIE model family powers ERNIE Bot.
+	* [Baidu ERNIE / ERNIE Bot](https://wenxin.baidu.com/) â€” Baidu launched its chatbot on March 16, 2023. The ERNIE model family powers ERNIE Bot.
 		* API documentation: https://cloud.baidu.com/doc/WENXINWORKSHOP/s/clntwmv7t
 		* ERNIE Bot web app: https://yiyan.baidu.com/
 		* PaddlePaddle AI Studio application center: https://aistudio.baidu.com/application/center
-	* [01.AI / Yi](https://www.lingyiwanwu.com/) — an open-source multimodal model from China with a context window of up to 300,000 Chinese characters. An API is available.
+	* [01.AI / Yi](https://www.lingyiwanwu.com/) â€” an open-source multimodal model from China with a context window of up to 300,000 Chinese characters. An API is available.
 		* Wanzhi web app: https://www.wanzhi.com/ (summarize long documents or turn them into slide decks).
 		* API documentation: https://platform.lingyiwanwu.com/
 	* [iFLYTEK Spark](https://xinghuo.xfyun.cn/)
@@ -100,20 +100,20 @@ A curated guide to using and building with AI, covering large language models (L
 	* [StepFun](https://www.stepfun.com/) says its models deliver industry-leading performance in image understanding, multi-turn instruction following, mathematics, logical reasoning, and writing.
 		* Yuewen web app: https://stepchat.cn/chats/new
 		* API documentation: https://platform.stepfun.com/docs/zh/welcome
-	* [ModelBest / MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V/blob/main/README_zh.md) — a family of on-device multimodal models that produce high-quality text from images and text. Inference runs on phones and tablets. In the team’s [OpenCompass single-image evaluation](https://huggingface.co/openbmb/MiniCPM-V-2_6), the 8B-parameter MiniCPM-V 2.6 outscored GPT-4V.
+	* [ModelBest / MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V/blob/main/README_zh.md) â€” a family of on-device multimodal models that produce high-quality text from images and text. Inference runs on phones and tablets. In the teamâ€™s [OpenCompass single-image evaluation](https://huggingface.co/openbmb/MiniCPM-V-2_6), the 8B-parameter MiniCPM-V 2.6 outscored GPT-4V.
 		* Demo: https://huggingface.co/spaces/openbmb/MiniCPM-V-2_6
 	* Open-source Chinese LLMs: https://github.com/HqWu-HITCS/Awesome-Chinese-LLM
 * Image understanding APIs
-	* [OpenAI vision](https://developers.openai.com/api/docs/guides/images-vision) — send images and questions to a GPT model with vision support to read text in a screenshot or compare two photos.
+	* [OpenAI vision](https://developers.openai.com/api/docs/guides/images-vision) â€” send images and questions to a GPT model with vision support to read text in a screenshot or compare two photos.
 	* Gemini Pro Vision: https://ai.google.dev/tutorials/rest_quickstart#text-and-image_input
 * Conversational AI with natural interactions
-	* [Pi](https://pi.ai/) — a personable AI assistant for conversation.
-	* [GPT-Live](https://developers.openai.com/api/docs/models/gpt-live-1.1) — a real-time voice model for developers. GPT-Live-1.1 keeps listening while it speaks, so users can interrupt or switch languages mid-conversation.
-	* [Hume AI](https://www.hume.ai/) — models that recognize emotion in speech, available through an API. Talk to the voice assistant in the [online demo](https://demo.hume.ai/).
-* [Artificial Analysis](https://artificialanalysis.ai/) — leaderboards comparing language models across multiple performance measures.
-* [InferenceBench](https://inferencebench.io) — compares LLM inference costs and performance across models, GPUs, and cloud providers, including prices, throughput, context windows, and return on investment (ROI).
-* [ArtificialWatch](https://artificialwatch.com/) — checks major providers’ APIs every 60 seconds for new models and can alert you by email, browser notification, text message, or phone. A free plan is available.
-* [Free LLM API Hub](https://freellmapihub.com/) — a searchable directory of model APIs with free tiers or trial credits. Each entry links to the provider’s documentation and shows when it was checked. Download the data as CSV or llms.txt, or read it through the public [JSON API](https://freellmapihub.com/api/). The dataset is MIT-licensed, with LMArena rating data under CC BY 4.0.
+	* [Pi](https://pi.ai/) â€” a personable AI assistant for conversation.
+	* [GPT-Live](https://developers.openai.com/api/docs/models/gpt-live-1.1) â€” a real-time voice model for developers. GPT-Live-1.1 keeps listening while it speaks, so users can interrupt or switch languages mid-conversation.
+	* [Hume AI](https://www.hume.ai/) â€” models that recognize emotion in speech, available through an API. Talk to the voice assistant in the [online demo](https://demo.hume.ai/).
+* [Artificial Analysis](https://artificialanalysis.ai/) â€” leaderboards comparing language models across multiple performance measures.
+* [InferenceBench](https://inferencebench.io) â€” compares LLM inference costs and performance across models, GPUs, and cloud providers, including prices, throughput, context windows, and return on investment (ROI).
+* [ArtificialWatch](https://artificialwatch.com/) â€” checks major providersâ€™ APIs every 60 seconds for new models and can alert you by email, browser notification, text message, or phone. A free plan is available.
+* [Free LLM API Hub](https://freellmapihub.com/) â€” a searchable directory of model APIs with free tiers or trial credits. Each entry links to the providerâ€™s documentation and shows when it was checked. Download the data as CSV or llms.txt, or read it through the public [JSON API](https://freellmapihub.com/api/). The dataset is MIT-licensed, with LMArena rating data under CC BY 4.0.
 
 
 
@@ -123,22 +123,22 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Codex <a name="codex"></a>
 
-* OpenAI’s coding assistant can implement features, fix bugs, run tests, review changes, and explain why it made a change.
+* OpenAIâ€™s coding assistant can implement features, fix bugs, run tests, review changes, and explain why it made a change.
 * Ways to use Codex
-	* [Desktop app](https://learn.chatgpt.com/docs/app) — use Codex in the ChatGPT desktop app on macOS, Windows, or Linux to manage projects and tasks and review files and results in one place.
-	* [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) — edit local projects from the terminal. Use `codex exec` in scripts or CI. The [source code](https://github.com/openai/codex) is licensed under Apache 2.0.
-	* [IDE extension](https://learn.chatgpt.com/docs/codex/ide) — reference open files or selected code and review changes inline in VS Code and compatible editors. Xcode and JetBrains IDEs also have integrations.
-	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) — each task has its own cloud workspace. Configure the repository, dependencies, and tools in advance. Tasks keep running when your computer is off.
+	* [Desktop app](https://learn.chatgpt.com/docs/app) â€” use Codex in the ChatGPT desktop app on macOS, Windows, or Linux to manage projects and tasks and review files and results in one place.
+	* [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) â€” edit local projects from the terminal. Use `codex exec` in scripts or CI. The [source code](https://github.com/openai/codex) is licensed under Apache 2.0.
+	* [IDE extension](https://learn.chatgpt.com/docs/codex/ide) â€” reference open files or selected code and review changes inline in VS Code and compatible editors. Xcode and JetBrains IDEs also have integrations.
+	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) â€” each task has its own cloud workspace. Configure the repository, dependencies, and tools in advance. Tasks keep running when your computer is off.
 * Codex shares plan limits with ChatGPT Work. Free and Go offer limited desktop access. Plus adds the CLI, IDE extension, and cloud integrations. Pro raises usage limits. An API key lets you pay by usage in environments such as CI. [Compare access by plan](https://learn.chatgpt.com/docs/pricing).
 
 ### Claude Code <a name="claude-code"></a>
 
-* Anthropic’s AI coding service can explore a project, plan and implement changes across files, fix bugs, run tests, and handle Git workflows. One Claude subscription gives access to multiple interfaces, including the CLI, desktop app, IDE extensions, and web app.
+* Anthropicâ€™s AI coding service can explore a project, plan and implement changes across files, fix bugs, run tests, and handle Git workflows. One Claude subscription gives access to multiple interfaces, including the CLI, desktop app, IDE extensions, and web app.
 * Website: https://claude.com/product/claude-code
 * Documentation: https://code.claude.com/docs/en/overview
 * Ways to use Claude Code
-	* [Desktop app](https://code.claude.com/docs/en/desktop) — the Code tab in Claude Desktop lets you run sessions in parallel, review diffs, use a built-in terminal, and preview apps. Available on macOS and Windows, with a Linux beta.
-	* CLI — work on local repositories in the terminal, use command-line tools and MCP, and run Claude Code in scripts or automated workflows.
+	* [Desktop app](https://code.claude.com/docs/en/desktop) â€” the Code tab in Claude Desktop lets you run sessions in parallel, review diffs, use a built-in terminal, and preview apps. Available on macOS and Windows, with a Linux beta.
+	* CLI â€” work on local repositories in the terminal, use command-line tools and MCP, and run Claude Code in scripts or automated workflows.
 	* Integrations are available for VS Code and JetBrains IDEs. The web app requires no local installation.
 * Subscription pricing: https://claude.com/pricing
 	* Pro costs $20/month or $200/year and includes both Claude chat and Claude Code.
@@ -148,7 +148,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### GitHub Copilot <a name="gitub-copilot"></a>
 
-* GitHub’s coding assistant works in editors such as VS Code and JetBrains IDEs, in the terminal and desktop app, and as a cloud agent on GitHub. It can complete code, answer questions about a codebase, edit multiple files, and review code. Assign a task from an issue and get the changes back in a pull request.
+* GitHubâ€™s coding assistant works in editors such as VS Code and JetBrains IDEs, in the terminal and desktop app, and as a cloud agent on GitHub. It can complete code, answer questions about a codebase, edit multiple files, and review code. Assign a task from an issue and get the changes back in a pull request.
 * Website: https://github.com/features/copilot
 * Pricing: https://github.com/features/copilot/plans
 	* Free includes 2,000 code completions per month with limited features, chat, and agent usage.
@@ -160,66 +160,67 @@ A curated guide to using and building with AI, covering large language models (L
 * Website: https://cursor.com/
 * Pricing: https://cursor.com/pricing
 	* The free plan has usage limits.
-	* Plus costs $8/month and includes Grok models only. Premium and higher tiers also offer third-party models billed separately by usage. See the pricing page for each plan’s allowance.
+	* Plus costs $8/month and includes Grok models only. Premium and higher tiers also offer third-party models billed separately by usage. See the pricing page for each planâ€™s allowance.
 
 ### More Coding Tools
 
 * AI editors and editor extensions
-	* [Windsurf](https://codeium.com/windsurf) — Codeium’s VS Code-based editor combines an integrated agent with advanced AI coding assistance. New users get a two-week Pro trial.
-	* [Cline (formerly Claude Dev)](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) — a VS Code extension with a coding agent that creates or edits project files through chat. Bring your own LLM API access. [Open source](https://github.com/cline/cline).
-	* [Kilo Code](https://kilo.ai/) — an open-source coding tool with VS Code and JetBrains extensions, a CLI, cloud agents, and code review. Switch models mid-task and choose modes for planning, coding, or debugging. Its [repository](https://github.com/Kilo-Org/kilocode) had over 27,000 stars by October 2026, making it one of the more widely followed open-source coding tools. MIT-licensed, with model usage billed separately.
-	* [Trae](https://www.trae.ai/) — ByteDance’s AI editor for international users, similar to Cursor and Windsurf. It offers a limited free plan and [paid plans](https://www.trae.ai/pricing). [Downloads](https://www.trae.ai/download) are available for macOS, Windows, and Linux.
-	* [CodeGeeX](https://codegeex.cn/) — Zhipu AI’s coding assistant supports over 20 programming languages and integrates with VS Code, JetBrains IDEs, and other development tools. Free for individuals. Enterprises can opt for a private deployment.
-	* [TRAE Plugin (formerly MarsCode)](https://www.trae.cn/plugin) — ByteDance’s coding assistant offers completions, predictions, and Q&A in VS Code, JetBrains IDEs, and other editors. Free for individuals.
-	* [Tongyi Lingma](https://tongyi.aliyun.com/lingma) — Alibaba Cloud’s extension for VS Code, JetBrains IDEs, and other editors. Free for individuals.
-	* [Tencent CodeBuddy](https://cloud.tencent.com/product/acc) — Tencent Cloud’s editor extension. Free for individuals.
-	* [Baidu Comate](https://comate.baidu.com/zh) — Baidu’s editor extension. Free for individuals.
-	* [CodeFuse](https://codefuse.alipay.com/welcome/download) — Ant Group’s editor extension. Free for individuals.
-	* [Codeium](https://codeium.com/) — an extension for VS Code, JetBrains IDEs, and other editors.
+	* [Windsurf](https://codeium.com/windsurf) â€” Codeiumâ€™s VS Code-based editor combines an integrated agent with advanced AI coding assistance. New users get a two-week Pro trial.
+	* [Cline (formerly Claude Dev)](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) â€” a VS Code extension with a coding agent that creates or edits project files through chat. Bring your own LLM API access. [Open source](https://github.com/cline/cline).
+	* [Kilo Code](https://kilo.ai/) â€” an open-source coding tool with VS Code and JetBrains extensions, a CLI, cloud agents, and code review. Switch models mid-task and choose modes for planning, coding, or debugging. Its [repository](https://github.com/Kilo-Org/kilocode) had over 27,000 stars by October 2026, making it one of the more widely followed open-source coding tools. MIT-licensed, with model usage billed separately.
+	* [Trae](https://www.trae.ai/) â€” ByteDanceâ€™s AI editor for international users, similar to Cursor and Windsurf. It offers a limited free plan and [paid plans](https://www.trae.ai/pricing). [Downloads](https://www.trae.ai/download) are available for macOS, Windows, and Linux.
+	* [CodeGeeX](https://codegeex.cn/) â€” Zhipu AIâ€™s coding assistant supports over 20 programming languages and integrates with VS Code, JetBrains IDEs, and other development tools. Free for individuals. Enterprises can opt for a private deployment.
+	* [TRAE Plugin (formerly MarsCode)](https://www.trae.cn/plugin) â€” ByteDanceâ€™s coding assistant offers completions, predictions, and Q&A in VS Code, JetBrains IDEs, and other editors. Free for individuals.
+	* [Tongyi Lingma](https://tongyi.aliyun.com/lingma) â€” Alibaba Cloudâ€™s extension for VS Code, JetBrains IDEs, and other editors. Free for individuals.
+	* [Tencent CodeBuddy](https://cloud.tencent.com/product/acc) â€” Tencent Cloudâ€™s editor extension. Free for individuals.
+	* [Baidu Comate](https://comate.baidu.com/zh) â€” Baiduâ€™s editor extension. Free for individuals.
+	* [CodeFuse](https://codefuse.alipay.com/welcome/download) â€” Ant Groupâ€™s editor extension. Free for individuals.
+	* [Codeium](https://codeium.com/) â€” an extension for VS Code, JetBrains IDEs, and other editors.
 		* The individual plan includes code suggestions and chat for free.
-	* [Tabnine](https://www.tabnine.com/) — an extension for VS Code, JetBrains IDEs, and other editors.
+	* [Tabnine](https://www.tabnine.com/) â€” an extension for VS Code, JetBrains IDEs, and other editors.
 		* The free basic plan includes basic code completion.
-	* [Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer/) — an extension for VS Code, JetBrains IDEs, and other editors.
+	* [Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer/) â€” an extension for VS Code, JetBrains IDEs, and other editors.
 		* The free individual tier includes code suggestions, reference tracking, and security scans.
 * Terminal coding agents
-	* [OpenCode](https://opencode.ai/) — an open-source coding agent that explores projects, edits code, and runs commands from a terminal, desktop app, or editor. It works with several model providers and with local models. Its [repository](https://github.com/anomalyco/opencode) had over 220,000 stars by October 2026, making it a popular open-source coding agent. The MIT-licensed software is free. Model providers may charge for usage.
-	* [Pi](https://pi.dev/) — Mario Zechner’s minimalist coding agent also comes as an embeddable SDK. Customize workflows with extensions, skills, and prompt templates, and use hosted or local models. Its small, extensible design has attracted developer interest, and OpenClaw uses it as one of its underlying agents. The [source code](https://github.com/earendil-works/pi) is MIT-licensed. Model fees are separate. Inflection’s chatbot of the same name is a separate product.
-	* [Aider](https://aider.chat/) — an open-source AI pair programmer for the terminal. It uses a repository map to understand a project, edits across files, and integrates with Git commits, diffs, and undo. An early favorite among terminal coding tools, it has collected extensive [developer feedback](https://github.com/Aider-AI/aider#kind-words-from-users). Apache-2.0-licensed and compatible with hosted or local models. Model fees are separate.
-	* [Qwen Code](https://github.com/QwenLM/qwen-code) — an open-source coding agent with a terminal interface, editor extensions, and a desktop app. Connect a model provider or local model for MCP, skills, and code review. Licensed under Apache 2.0. You configure model access, and your provider sets fees and limits.
-	* [Antigravity CLI](https://antigravity.google/product/antigravity-cli) — Google Antigravity’s terminal interface supports natural-language coding, multiple agents working together in the background, plugins, MCP, skills, and hooks. Google ended Gemini CLI’s free individual service and its Google AI Pro and Ultra access and [recommends migrating](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) to Antigravity CLI.
-	* [Trae Agent](https://github.com/bytedance/trae-agent) — ByteDance’s open-source command-line coding agent supports multiple model providers, file editing, shell execution, and agent trajectory logging. Its modular design suits research and customization. It is a separate project from the Trae editor. MIT-licensed and requires a configured model service.
-	* [Imagera Code](https://imagera.ai/code) — a terminal agent that reads and edits code, runs commands and tests, and uses MCP servers as tools. Run it noninteractively with `imagera-code run` in scripts or CI. A single subscription covers hundreds of models, including Claude, GPT, and Gemini. Usage allowances reset every three hours and also have a weekly cap. Install with `npm i -g imagera-code` on macOS, Linux, or Windows.
+	* [OpenCode](https://opencode.ai/) â€” an open-source coding agent that explores projects, edits code, and runs commands from a terminal, desktop app, or editor. It works with several model providers and with local models. Its [repository](https://github.com/anomalyco/opencode) had over 220,000 stars by October 2026, making it a popular open-source coding agent. The MIT-licensed software is free. Model providers may charge for usage.
+	* [Pi](https://pi.dev/) â€” Mario Zechnerâ€™s minimalist coding agent also comes as an embeddable SDK. Customize workflows with extensions, skills, and prompt templates, and use hosted or local models. Its small, extensible design has attracted developer interest, and OpenClaw uses it as one of its underlying agents. The [source code](https://github.com/earendil-works/pi) is MIT-licensed. Model fees are separate. Inflectionâ€™s chatbot of the same name is a separate product.
+	* [Aider](https://aider.chat/) â€” an open-source AI pair programmer for the terminal. It uses a repository map to understand a project, edits across files, and integrates with Git commits, diffs, and undo. An early favorite among terminal coding tools, it has collected extensive [developer feedback](https://github.com/Aider-AI/aider#kind-words-from-users). Apache-2.0-licensed and compatible with hosted or local models. Model fees are separate.
+	* [Qwen Code](https://github.com/QwenLM/qwen-code) â€” an open-source coding agent with a terminal interface, editor extensions, and a desktop app. Connect a model provider or local model for MCP, skills, and code review. Licensed under Apache 2.0. You configure model access, and your provider sets fees and limits.
+	* [Antigravity CLI](https://antigravity.google/product/antigravity-cli) â€” Google Antigravityâ€™s terminal interface supports natural-language coding, multiple agents working together in the background, plugins, MCP, skills, and hooks. Google ended Gemini CLIâ€™s free individual service and its Google AI Pro and Ultra access and [recommends migrating](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) to Antigravity CLI.
+	* [Trae Agent](https://github.com/bytedance/trae-agent) â€” ByteDanceâ€™s open-source command-line coding agent supports multiple model providers, file editing, shell execution, and agent trajectory logging. Its modular design suits research and customization. It is a separate project from the Trae editor. MIT-licensed and requires a configured model service.
+	* [Imagera Code](https://imagera.ai/code) â€” a terminal agent that reads and edits code, runs commands and tests, and uses MCP servers as tools. Run it noninteractively with `imagera-code run` in scripts or CI. A single subscription covers hundreds of models, including Claude, GPT, and Gemini. Usage allowances reset every three hours and also have a weekly cap. Install with `npm i -g imagera-code` on macOS, Linux, or Windows.
 		* Dedicated subscriptions start at $20/month. Existing Imagera subscribers can also pay with credits.
 * Website design and generation
-	* [ChatGPT Sites](https://chatgpt.com/features/sites/) — create and publish websites or small apps, such as team dashboards and calculators, through chat. Refine the preview, then grant access to selected visitors, share with a workspace, or publish publicly. Custom domains are supported. The public beta is available on eligible paid plans.
-	* [Bolt.new](https://bolt.new/) — StackBlitz’s browser-based coding tool generates, edits, runs, and deploys full-stack sites in one workspace. It supports several JavaScript frontend and backend stacks.
-	* [Lovable](https://lovable.dev/) — build and modify websites and full-stack apps through chat, edit the interface visually, and add a backend, authentication, and deployment. A popular choice for vibe coding. [Zapier’s hands-on comparison](https://zapier.com/blog/lovable-vs-bolt/) highlights its polished interfaces and accessibility for nontechnical founders.
-	* [Replit Agent](https://replit.com/products/agent) — build an app through chat, then run, debug, and deploy it on Replit’s cloud development platform. Like Lovable and Bolt, it is a popular vibe coding tool. A [hands-on comparison](https://zapier.com/blog/lovable-vs-bolt/) found it more flexible in the kinds of apps you can build and the infrastructure you can control, with a steeper learning curve. Agent usage and cloud resources are billed according to plan.
-	* [v0.dev](https://v0.dev/) — Vercel’s AI web design and development tool generates pages through chat and publishes them in one click. It focuses on shadcn/ui (React) and Tailwind, with more frontend stacks planned. A free allowance is available.
-	* [Wegic](https://wegic.ai/) — design and build websites through conversation, keep refining them in chat, and publish in one click.
-	* [OpenUI](https://github.com/wandb/openui) — an open-source tool that generates frontend code from a description. Refine the UI with follow-up prompts and export HTML or components for React, Vue, and other frameworks. Accepts prompts in Chinese. [Online demo](https://openui.fly.dev/).
-	* [EveryApp App Builder](https://everyapp.pro/app-builder) — describe a personal web app in natural language. EveryApp hosts it at its own URL, and you can invite others to use it. Creating apps requires Pro.
-	* [Ginta](https://ginta.app/) — a site builder for small businesses. Describe your business to generate and publish a site with contact forms, bookings, an online store with Stripe payments, or a blog. Its remote MCP server lets you build and edit from Claude, ChatGPT, or Claude Code. Closed source. Free sites carry a small “Made with Ginta” label. Custom domains require a paid plan starting at €5/month.
-	* [Kliv](https://kliv.dev/zh) — build and host web apps or sites from a natural-language description. Includes a database, user accounts, Stripe payments, email delivery, and custom domains. Its AI can write and run automated tests. A Simplified Chinese interface and a free plan are available. Build and resource allowances vary by plan.
+	* [ChatGPT Sites](https://chatgpt.com/features/sites/) â€” create and publish websites or small apps, such as team dashboards and calculators, through chat. Refine the preview, then grant access to selected visitors, share with a workspace, or publish publicly. Custom domains are supported. The public beta is available on eligible paid plans.
+	* [Bolt.new](https://bolt.new/) â€” StackBlitzâ€™s browser-based coding tool generates, edits, runs, and deploys full-stack sites in one workspace. It supports several JavaScript frontend and backend stacks.
+	* [Lovable](https://lovable.dev/) â€” build and modify websites and full-stack apps through chat, edit the interface visually, and add a backend, authentication, and deployment. A popular choice for vibe coding. [Zapierâ€™s hands-on comparison](https://zapier.com/blog/lovable-vs-bolt/) highlights its polished interfaces and accessibility for nontechnical founders.
+	* [Replit Agent](https://replit.com/products/agent) â€” build an app through chat, then run, debug, and deploy it on Replitâ€™s cloud development platform. Like Lovable and Bolt, it is a popular vibe coding tool. A [hands-on comparison](https://zapier.com/blog/lovable-vs-bolt/) found it more flexible in the kinds of apps you can build and the infrastructure you can control, with a steeper learning curve. Agent usage and cloud resources are billed according to plan.
+	* [v0.dev](https://v0.dev/) â€” Vercelâ€™s AI web design and development tool generates pages through chat and publishes them in one click. It focuses on shadcn/ui (React) and Tailwind, with more frontend stacks planned. A free allowance is available.
+	* [Wegic](https://wegic.ai/) â€” design and build websites through conversation, keep refining them in chat, and publish in one click.
+	* [OpenUI](https://github.com/wandb/openui) â€” an open-source tool that generates frontend code from a description. Refine the UI with follow-up prompts and export HTML or components for React, Vue, and other frameworks. Accepts prompts in Chinese. [Online demo](https://openui.fly.dev/).
+	* [EveryApp App Builder](https://everyapp.pro/app-builder) â€” describe a personal web app in natural language. EveryApp hosts it at its own URL, and you can invite others to use it. Creating apps requires Pro.
+	* [Ginta](https://ginta.app/) â€” a site builder for small businesses. Describe your business to generate and publish a site with contact forms, bookings, an online store with Stripe payments, or a blog. Its remote MCP server lets you build and edit from Claude, ChatGPT, or Claude Code. Closed source. Free sites carry a small â€œMade with Gintaâ€ label. Custom domains require a paid plan starting at â‚¬5/month.
+	* [Kliv](https://kliv.dev/zh) â€” build and host web apps or sites from a natural-language description. Includes a database, user accounts, Stripe payments, email delivery, and custom domains. Its AI can write and run automated tests. A Simplified Chinese interface and a free plan are available. Build and resource allowances vary by plan.
 * Other tools
-	* [OpenHands (formerly OpenDevin)](https://openhands.dev/) — an open-source software engineering agent platform that reads and writes code, runs commands, and uses a browser. Its Agent Canvas manages coding tasks and automations across local, remote, and cloud environments. Its [repository](https://github.com/OpenHands/OpenHands) had over 90,000 stars by October 2026, making it a prominent open-source software engineering agent project. The MIT-licensed core can be self-hosted. Models and hosting are billed separately.
-	* [Augment Code](https://www.augmentcode.com/product) — a coding platform that uses codebase context, with a CLI and the Cosmos cloud agent. Standard costs $20/month and includes $20 in monthly usage shared across the team. [Plans and usage rules](https://www.augmentcode.com/pricing).
-	* [CopyCoder](https://copycoder.ai/) — turns web designs and wireframes into prompts for coding tools such as Cursor, Windsurf, Bolt.new, and v0.dev.
-	* [Devin](https://www.cognition-labs.com/introducing-devin) — Cognition Labs’ AI software engineer can learn and carry out development tasks autonomously. The service is open to users. [Plans and usage limits](https://devin.ai/pricing).
-	* [Gru.ai](https://gru.ai/) — an online coding agent that generates Python or TypeScript code for a given task.
-	* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — an open-source debugger for AI coding agents. It records an entire session at the process and socket level, putting model requests, shell exit codes, file changes per turn, and MCP calls on one timeline. Replay a session byte for byte offline, or branch from a checkpoint with a different model to compare decisions. Works with Claude Code, Cursor, Codex, OpenCode, and others. Free to run locally.
-	* [CurlShot](https://curlshot.com/) — a screenshot API and MCP server that lets coding agents such as Claude Code and Cursor see web pages. One HTTP request renders a URL, HTML, or Markdown in headless Chromium as PNG, JPEG, WebP, PDF, or a scrolling recording (MP4, WebM, or GIF). Includes an OpenAPI 3.1 specification, llms.txt, and an n8n community node. A free allowance is available. Paid subscriptions are based on screenshot volume.
-	* [Frink](https://frink.dev/) — a local workbench for coding agents with parallel agents, visual workflows, scheduled triggers, and human approval steps. Workflows support Claude Code and Codex, with preview support for other agents. MIT-licensed and free to run on macOS or Linux. Agent and model services are billed separately.
-	* [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API) — an Apache-2.0-licensed, self-hosted tool that lets existing websites and scripts call locally configured coding assistants such as Codex and Claude Code through an OpenAI-compatible API. Includes an offline example that needs no model account. Live agents use their own accounts and quotas.
-	* [CC Switch](https://github.com/farion1231/cc-switch) — manage coding tool configurations, switch API providers for Claude Code, Codex, and Gemini CLI, and manage MCP, skills, and prompts in one place. Also shows ChatGPT subscription reset times and Codex credit balances. MIT-licensed for Windows, macOS, and Linux. Model services are billed separately.
-	* [Orbi](https://orbi.build/zh/) — automates GitHub coding tasks. Label an issue `ai-ready` to have an agent implement and test changes in an isolated workspace. A separate AI session reviews the changes and addresses findings before the pull request merges automatically once its merge conditions are met. AGPL-3.0-licensed and self-hostable, with separate model fees. A paid Cloud edition offers a limited free trial.
-	* [deed.page](https://deed.page) — static hosting for coding agents. Publish HTML pages or folders of static files via HTTP API, MCP, or an [Agent Skill](https://github.com/f-o-x11/deed-page-skill) without creating an account. Public URLs have no expiration date by default. Each publish request is limited to 4 MB. The [documentation](https://deed.page/docs) explains how to upload larger sites in stages.
+	* [OpenHands (formerly OpenDevin)](https://openhands.dev/) â€” an open-source software engineering agent platform that reads and writes code, runs commands, and uses a browser. Its Agent Canvas manages coding tasks and automations across local, remote, and cloud environments. Its [repository](https://github.com/OpenHands/OpenHands) had over 90,000 stars by October 2026, making it a prominent open-source software engineering agent project. The MIT-licensed core can be self-hosted. Models and hosting are billed separately.
+	* [Augment Code](https://www.augmentcode.com/product) â€” a coding platform that uses codebase context, with a CLI and the Cosmos cloud agent. Standard costs $20/month and includes $20 in monthly usage shared across the team. [Plans and usage rules](https://www.augmentcode.com/pricing).
+	* [CopyCoder](https://copycoder.ai/) â€” turns web designs and wireframes into prompts for coding tools such as Cursor, Windsurf, Bolt.new, and v0.dev.
+	* [Devin](https://www.cognition-labs.com/introducing-devin) â€” Cognition Labsâ€™ AI software engineer can learn and carry out development tasks autonomously. The service is open to users. [Plans and usage limits](https://devin.ai/pricing).
+	* [Gru.ai](https://gru.ai/) â€” an online coding agent that generates Python or TypeScript code for a given task.
+	* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) â€” an open-source debugger for AI coding agents. It records an entire session at the process and socket level, putting model requests, shell exit codes, file changes per turn, and MCP calls on one timeline. Replay a session byte for byte offline, or branch from a checkpoint with a different model to compare decisions. Works with Claude Code, Cursor, Codex, OpenCode, and others. Free to run locally.
+	* [CurlShot](https://curlshot.com/) â€” a screenshot API and MCP server that lets coding agents such as Claude Code and Cursor see web pages. One HTTP request renders a URL, HTML, or Markdown in headless Chromium as PNG, JPEG, WebP, PDF, or a scrolling recording (MP4, WebM, or GIF). Includes an OpenAPI 3.1 specification, llms.txt, and an n8n community node. A free allowance is available. Paid subscriptions are based on screenshot volume.
+	* [Frink](https://frink.dev/) â€” a local workbench for coding agents with parallel agents, visual workflows, scheduled triggers, and human approval steps. Workflows support Claude Code and Codex, with preview support for other agents. MIT-licensed and free to run on macOS or Linux. Agent and model services are billed separately.
+	* [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API) â€” an Apache-2.0-licensed, self-hosted tool that lets existing websites and scripts call locally configured coding assistants such as Codex and Claude Code through an OpenAI-compatible API. Includes an offline example that needs no model account. Live agents use their own accounts and quotas.
+	* [CC Switch](https://github.com/farion1231/cc-switch) â€” manage coding tool configurations, switch API providers for Claude Code, Codex, and Gemini CLI, and manage MCP, skills, and prompts in one place. Also shows ChatGPT subscription reset times and Codex credit balances. MIT-licensed for Windows, macOS, and Linux. Model services are billed separately.
+	* [Orbi](https://orbi.build/zh/) â€” automates GitHub coding tasks. Label an issue `ai-ready` to have an agent implement and test changes in an isolated workspace. A separate AI session reviews the changes and addresses findings before the pull request merges automatically once its merge conditions are met. AGPL-3.0-licensed and self-hostable, with separate model fees. A paid Cloud edition offers a limited free trial.
+	* [deed.page](https://deed.page) â€” static hosting for coding agents. Publish HTML pages or folders of static files via HTTP API, MCP, or an [Agent Skill](https://github.com/f-o-x11/deed-page-skill) without creating an account. Public URLs have no expiration date by default. Each publish request is limited to 4 MB. The [documentation](https://deed.page/docs) explains how to upload larger sites in stages.
 		* A limited free plan and paid subscriptions are available.
-	* [agent-qa](https://github.com/vostride/agent-qa) — a QA agent that tests web, Android, and iOS apps from natural-language instructions. It keeps evidence from each run and uses the memidex memory engine to save and reuse verified testing approaches. Includes a CLI, visual dashboard, MCP, and agent skills. Source available under FSL-1.1-ALv2, which restricts competitive use. Permitted uses carry no software fee. Model and external browser or device services are billed separately.
-	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) — an MCP server and Claude Code plugin for checking npm dependencies before a coding agent recommends, installs, or upgrades them. Checks for malicious packages, known vulnerabilities (OSV, GitHub Security Advisories, NVD), typosquatting, maintainer changes, install scripts, and publish provenance. It can also audit a full package.json or lockfile. The remote MCP endpoint at `https://npmscan.com/api/mcp` is read-only and free, requires no account or API key, and allows 30 requests per minute per IP. The plugin and skills are MIT-licensed. The closed-source server receives the package names and dependency lists you query.
-	* [Bello](https://github.com/Makson179/Bello) — a command-line tool for coordinating coding agents. Enable run supervision, completion review, and adversarial testing as needed, with a separate model for each role. An optional local model condenses tool output. Works with Codex and Claude Code subscriptions or model APIs. The MIT-licensed software is free. Models and subscriptions are billed separately.
-	* [LogBrew](https://logbrew.co/) — groups application errors into issues. Its hosted [MCP server](https://github.com/LogBrewCo/mcp) lets coding agents read stack traces, logs, and traces for projects you authorize through OAuth. Updating an issue requires separate write access. The server is Apache-2.0-licensed and the [agent skills](https://github.com/LogBrewCo/skills) are MIT-licensed.
+	* [agent-qa](https://github.com/vostride/agent-qa) â€” a QA agent that tests web, Android, and iOS apps from natural-language instructions. It keeps evidence from each run and uses the memidex memory engine to save and reuse verified testing approaches. Includes a CLI, visual dashboard, MCP, and agent skills. Source available under FSL-1.1-ALv2, which restricts competitive use. Permitted uses carry no software fee. Model and external browser or device services are billed separately.
+	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) â€” an MCP server and Claude Code plugin for checking npm dependencies before a coding agent recommends, installs, or upgrades them. Checks for malicious packages, known vulnerabilities (OSV, GitHub Security Advisories, NVD), typosquatting, maintainer changes, install scripts, and publish provenance. It can also audit a full package.json or lockfile. The remote MCP endpoint at `https://npmscan.com/api/mcp` is read-only and free, requires no account or API key, and allows 30 requests per minute per IP. The plugin and skills are MIT-licensed. The closed-source server receives the package names and dependency lists you query.
+	* [Bello](https://github.com/Makson179/Bello) â€” a command-line tool for coordinating coding agents. Enable run supervision, completion review, and adversarial testing as needed, with a separate model for each role. An optional local model condenses tool output. Works with Codex and Claude Code subscriptions or model APIs. The MIT-licensed software is free. Models and subscriptions are billed separately.
+	* [LogBrew](https://logbrew.co/) â€” groups application errors into issues. Its hosted [MCP server](https://github.com/LogBrewCo/mcp) lets coding agents read stack traces, logs, and traces for projects you authorize through OAuth. Updating an issue requires separate write access. The server is Apache-2.0-licensed and the [agent skills](https://github.com/LogBrewCo/skills) are MIT-licensed.
 		* The [free plan](https://logbrew.co/en/pricing) includes 100,000 errors per month, with a shared monthly allowance of 50 GB for logs and actions. Data is retained for 30 days. No card required.
+	* [DidItReset](https://diditreset.com/) â€” a free, no-signup website that tracks verified global OpenAI Codex usage-limit resets and banked resets, and publishes a 24/48-hour reset forecast plus a personal weekly-reset countdown.
 
 
 
@@ -229,143 +230,143 @@ A curated guide to using and building with AI, covering large language models (L
 
 * [Midjourney](https://www.midjourney.com/home)<a name="midjourney"></a> is a popular AI image generator that started on Discord and now has a standalone web app. Its accessible interface and richly styled output make it a good starting point for exploring AI art.
 	* Monthly plans
-		* Basic — $10/month for 3.3 hours of Fast GPU Time.
-		* Standard — $30/month for 15 hours of Fast GPU Time and unlimited image generation in Relax Mode.
-		* Pro — $60/month for 30 hours of Fast GPU Time and unlimited image generation in Relax Mode.
-		* Mega — $120/month for 60 hours of Fast GPU Time and unlimited image generation in Relax Mode.
+		* Basic â€” $10/month for 3.3 hours of Fast GPU Time.
+		* Standard â€” $30/month for 15 hours of Fast GPU Time and unlimited image generation in Relax Mode.
+		* Pro â€” $60/month for 30 hours of Fast GPU Time and unlimited image generation in Relax Mode.
+		* Mega â€” $120/month for 60 hours of Fast GPU Time and unlimited image generation in Relax Mode.
 
 * [OpenAI image generation / GPT Image](https://developers.openai.com/api/docs/guides/image-generation)<a name="dall-e"></a> generates images from prompts and edits existing images. Developers can use the Images API or Responses API. API usage is billed separately.
-	* [GPT Image 2.6](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26) — use Flare to explore several drafts quickly and Sunburst for detailed final images and edits. Mark the areas to change on a reference image, or use the Image API to generate SVGs or animated GIFs.
+	* [GPT Image 2.6](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26) â€” use Flare to explore several drafts quickly and Sunburst for detailed final images and edits. Mark the areas to change on a reference image, or use the Image API to generate SVGs or animated GIFs.
 	* [ChatGPT Images](https://chatgpt.com/images/) lets you create and edit images directly in ChatGPT. [ChatGPT Images 2.0](https://openai.com/index/introducing-chatgpt-images-2-0/), released in April 2026, improved multilingual text layout. Its API counterpart is [GPT Image 2](https://developers.openai.com/api/docs/models/gpt-image-2).
-	* Legacy models — OpenAI retired the DALL·E 2 and DALL·E 3 APIs on May 12, 2026. See the [deprecation notice](https://developers.openai.com/api/docs/deprecations).
+	* Legacy models â€” OpenAI retired the DALLÂ·E 2 and DALLÂ·E 3 APIs on May 12, 2026. See the [deprecation notice](https://developers.openai.com/api/docs/deprecations).
 
-* [Nano Banana / Gemini image generation](https://deepmind.google/models/gemini-image/) — Google’s image generation and editing models can edit through conversation, blend reference images, and keep people and objects consistent across successive edits. The first model gained attention in August 2025 for its image edits. Available in Gemini, Google AI Studio, and the API.
+* [Nano Banana / Gemini image generation](https://deepmind.google/models/gemini-image/) â€” Googleâ€™s image generation and editing models can edit through conversation, blend reference images, and keep people and objects consistent across successive edits. The first model gained attention in August 2025 for its image edits. Available in Gemini, Google AI Studio, and the API.
 
-* [Ideogram](https://ideogram.ai/) — an image generation and editing platform for text-heavy posters, covers, logos, and product designs. Known for rendering English lettering well, it earned praise for typography and finished designs in [Contra Labs’ designer evaluation](https://contralabs.com/research/ideogram-v4-typography-leader). Complex text still needs proofreading. Available on the web and via API.
+* [Ideogram](https://ideogram.ai/) â€” an image generation and editing platform for text-heavy posters, covers, logos, and product designs. Known for rendering English lettering well, it earned praise for typography and finished designs in [Contra Labsâ€™ designer evaluation](https://contralabs.com/research/ideogram-v4-typography-leader). Complex text still needs proofreading. Available on the web and via API.
 
-* [Stable Diffusion](https://stability.ai/stable-image)<a name="sd"></a> — Stability AI’s image generation model can run locally. Its open-source ecosystem has grown rapidly, with applications in art, design, and multimedia production.
+* [Stable Diffusion](https://stability.ai/stable-image)<a name="sd"></a> â€” Stability AIâ€™s image generation model can run locally. Its open-source ecosystem has grown rapidly, with applications in art, design, and multimedia production.
 	* Extensions
 		* ComfyUI: https://github.com/Comfy-Org/ComfyUI
 			* Chinese-language learning community: https://www.comflowy.com/zh-CN
 
-* [FLUX](https://bfl.ai/) — Black Forest Labs’ models generate images from text, edit reference images, and combine multiple images. An [official API](https://docs.bfl.ai/quick_start/introduction) and some open-weight models are available. Self-hosting and commercial use depend on the specific model and its [license](https://bfl.ai/licensing).
+* [FLUX](https://bfl.ai/) â€” Black Forest Labsâ€™ models generate images from text, edit reference images, and combine multiple images. An [official API](https://docs.bfl.ai/quick_start/introduction) and some open-weight models are available. Self-hosting and commercial use depend on the specific model and its [license](https://bfl.ai/licensing).
 
-* [Qwen-Image](https://github.com/QwenLM/Qwen-Image) — Alibaba’s image generation and editing models excel at Chinese text, multiline typography, and precise edits. Their open-weight releases have a community ecosystem around ComfyUI, Diffusers, and inference acceleration for local deployment and custom workflows. Try them in [Qwen Chat](https://chat.qwen.ai/). Check each version for weight availability and licensing.
+* [Qwen-Image](https://github.com/QwenLM/Qwen-Image) â€” Alibabaâ€™s image generation and editing models excel at Chinese text, multiline typography, and precise edits. Their open-weight releases have a community ecosystem around ComfyUI, Diffusers, and inference acceleration for local deployment and custom workflows. Try them in [Qwen Chat](https://chat.qwen.ai/). Check each version for weight availability and licensing.
 
-* [Seedream](https://seed.bytedance.com/en/seedream5_0_pro) — ByteDance Seed’s image models generate text-heavy infographics and multilingual posters and edit reference images. Version 5.0 Pro can also use annotations such as bounding boxes or sketches to guide edits and separate layers. Create images in [Jimeng AI](https://jimeng.jianying.com/ai-tool/home) or access the models through official developer platforms such as Volcano Engine’s Ark.
+* [Seedream](https://seed.bytedance.com/en/seedream5_0_pro) â€” ByteDance Seedâ€™s image models generate text-heavy infographics and multilingual posters and edit reference images. Version 5.0 Pro can also use annotations such as bounding boxes or sketches to guide edits and separate layers. Create images in [Jimeng AI](https://jimeng.jianying.com/ai-tool/home) or access the models through official developer platforms such as Volcano Engineâ€™s Ark.
 
-* [Recraft](https://www.recraft.ai/) — a design platform that generates and edits illustrations, brand assets, and directly editable SVG vectors. Its V3 model topped the Artificial Analysis image arena in 2024 under the name “red_panda,” as described in the [launch announcement](https://blog.fal.ai/announcing-red_panda-by-recraft/). Its web app and API suit graphics that need further editing or scaling.
+* [Recraft](https://www.recraft.ai/) â€” a design platform that generates and edits illustrations, brand assets, and directly editable SVG vectors. Its V3 model topped the Artificial Analysis image arena in 2024 under the name â€œred_panda,â€ as described in the [launch announcement](https://blog.fal.ai/announcing-red_panda-by-recraft/). Its web app and API suit graphics that need further editing or scaling.
 
-* [Adobe Firefly](https://www.adobe.com/products/firefly.html) — Adobe’s generative platform and model family offers text-to-image generation, image editing, and Generative Fill in design tools such as Photoshop. Designers know it for its integration with Adobe workflows and Adobe’s approach to licensing training material for its own models. Third-party models on the platform have their own terms.
+* [Adobe Firefly](https://www.adobe.com/products/firefly.html) â€” Adobeâ€™s generative platform and model family offers text-to-image generation, image editing, and Generative Fill in design tools such as Photoshop. Designers know it for its integration with Adobe workflows and Adobeâ€™s approach to licensing training material for its own models. Third-party models on the platform have their own terms.
 
-* [Rao Edits](https://raoedits.top/) — an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
+* [Rao Edits](https://raoedits.top/) â€” an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
 
 ### AI Video Generation
 
-* [Seedance](https://seed.bytedance.com/en/seedance2_5) — ByteDance Seed’s video models combine text, image, audio, and video references to generate clips with sound. Cinematic shorts made with 2.0 went viral in February 2026 and prompted copyright disputes in the film industry. Version 2.5 can generate up to 30 seconds in one pass and offers finer control over references and video edits.
+* [Seedance](https://seed.bytedance.com/en/seedance2_5) â€” ByteDance Seedâ€™s video models combine text, image, audio, and video references to generate clips with sound. Cinematic shorts made with 2.0 went viral in February 2026 and prompted copyright disputes in the film industry. Version 2.5 can generate up to 30 seconds in one pass and offers finer control over references and video edits.
 	* Try it in [Jimeng AI](https://jimeng.jianying.com/ai-tool/home). Model availability varies by product, region, and plan.
-* [MiniMax video models / Hailuo AI](https://hailuoai.video/) — MiniMax’s Hailuo models generate video from text or images. [Hailuo 2.3](https://www.minimax.cn/news/minimax-hailuo-23) emphasizes body movement, subtle facial expressions, and camera motion. Available through the web app and official API.
+* [MiniMax video models / Hailuo AI](https://hailuoai.video/) â€” MiniMaxâ€™s Hailuo models generate video from text or images. [Hailuo 2.3](https://www.minimax.cn/news/minimax-hailuo-23) emphasizes body movement, subtle facial expressions, and camera motion. Available through the web app and official API.
 	* A later model, [MiniMax H3](https://www.minimax.io/blog/minimax-h3), supports multimodal references and editing, native stereo audio, and 2K video up to 15 seconds long.
-* [Google Veo](https://deepmind.google/models/veo/) — Google DeepMind’s video model generates footage, dialogue, ambient sound, and sound effects from text or reference images. A prominent example of native audiovisual generation, it is available in [Gemini](https://gemini.google.com/) and [Flow](https://labs.google/flow/) for short films, ads, and storyboards.
+* [Google Veo](https://deepmind.google/models/veo/) â€” Google DeepMindâ€™s video model generates footage, dialogue, ambient sound, and sound effects from text or reference images. A prominent example of native audiovisual generation, it is available in [Gemini](https://gemini.google.com/) and [Flow](https://labs.google/flow/) for short films, ads, and storyboards.
 	* Google shut down the Veo 3.1 preview models in the Gemini API on October 22, 2026. The [migration guide](https://ai.google.dev/gemini-api/docs/video) directs developers to Gemini Omni Flash or generally available models on the enterprise platform.
-* [Wan](https://wan.video/) — Alibaba’s video generation models and online creative platform. The open-weight [Wan2.2](https://github.com/Wan-Video/Wan2.2) family includes text-to-video, image-to-video, audio-driven generation, and character animation. It runs locally with ComfyUI and Diffusers and has an extensive collection of community workflows, making it an influential family for local video generation. The online service and open-weight releases have their own capabilities and licenses.
-* [LTX / LTX-2](https://ltx.io/) — Lightricks’ video platform and audiovisual models generate synchronized picture and sound. They offer open weights, local inference, LoRA training, and an API. A prominent open-weight audiovisual project with [native support in ComfyUI](https://blog.comfy.org/p/ltx-23-day-0-supporte-in-comfyui) for its releases. See the [code and models](https://github.com/Lightricks/LTX-2) for version-specific commercial and deployment terms.
-* [Runway](https://runway.com/) — generate and edit video, images, and audio in one cloud workspace using Runway’s own models or third-party models. A developer API is available. The free plan includes a one-time grant of 125 credits. [Paid plans and allowances](https://runway.com/pricing) · [Start creating](https://app.runwayml.com/).
-* [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) — Tencent Hunyuan’s text-to-video and image-to-video model. The code and weights are public, with local deployment and integrations for ComfyUI and Diffusers. The official native setup targets Linux with an NVIDIA GPU and requires at least 14 GB of VRAM with model offloading enabled.
-* [Pika](https://pika.art/) — a popular video generator known for animating still images. Recent versions emphasize playful video effects. Includes a free allowance.
-* [PixVerse](https://pixverse.ai/) — generate videos from text, images, or characters. Includes a free allowance.
-* [Stable Video Diffusion](https://stability.ai/stable-video) — Stability AI’s open-source video generation model can run locally.
+* [Wan](https://wan.video/) â€” Alibabaâ€™s video generation models and online creative platform. The open-weight [Wan2.2](https://github.com/Wan-Video/Wan2.2) family includes text-to-video, image-to-video, audio-driven generation, and character animation. It runs locally with ComfyUI and Diffusers and has an extensive collection of community workflows, making it an influential family for local video generation. The online service and open-weight releases have their own capabilities and licenses.
+* [LTX / LTX-2](https://ltx.io/) â€” Lightricksâ€™ video platform and audiovisual models generate synchronized picture and sound. They offer open weights, local inference, LoRA training, and an API. A prominent open-weight audiovisual project with [native support in ComfyUI](https://blog.comfy.org/p/ltx-23-day-0-supporte-in-comfyui) for its releases. See the [code and models](https://github.com/Lightricks/LTX-2) for version-specific commercial and deployment terms.
+* [Runway](https://runway.com/) â€” generate and edit video, images, and audio in one cloud workspace using Runwayâ€™s own models or third-party models. A developer API is available. The free plan includes a one-time grant of 125 credits. [Paid plans and allowances](https://runway.com/pricing) Â· [Start creating](https://app.runwayml.com/).
+* [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) â€” Tencent Hunyuanâ€™s text-to-video and image-to-video model. The code and weights are public, with local deployment and integrations for ComfyUI and Diffusers. The official native setup targets Linux with an NVIDIA GPU and requires at least 14 GB of VRAM with model offloading enabled.
+* [Pika](https://pika.art/) â€” a popular video generator known for animating still images. Recent versions emphasize playful video effects. Includes a free allowance.
+* [PixVerse](https://pixverse.ai/) â€” generate videos from text, images, or characters. Includes a free allowance.
+* [Stable Video Diffusion](https://stability.ai/stable-video) â€” Stability AIâ€™s open-source video generation model can run locally.
 	* [Introduction (in Chinese)](https://mp.weixin.qq.com/s/il3YahMQyw55KdQ7acxIow)
 	* [Tutorial](https://huggingface.co/docs/diffusers/main/en/using-diffusers/svd)
-* [OpenAI Sora (discontinued)](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) — OpenAI’s video generation product. The website and app closed on April 26, 2026. The Sora 2 models and Videos API were retired on September 24 of the same year. The announcement explains how to export past work.
-* [Kling model](https://kling.kuaishou.com/) / [Kling AI](https://klingai.kuaishou.com/) — Kuaishou’s model generates videos from text or images and extends existing clips. It can generate up to three minutes of HD video, earning it comparisons to Sora in China.
-* [Zhipu Ying](https://chatglm.cn/video) — Zhipu AI’s video tool generates video from text or images and can animate old photos. It can generate 10-second, 4K videos at 60 frames per second. Free to use, with API access.
-* [Vidu](https://www.vidu.studio/) — developed by Professor Jun Zhu’s team at Tsinghua University. It generates high-fidelity four- or eight-second clips at 1080p, with fast generation, consistent characters, and smooth motion in realistic or anime styles. Applications include games, film, and education.
-* [Luma Dream Machine](https://lumalabs.ai/dream-machine) — Luma AI’s model generates five-second videos from text or images. Includes a free allowance.
-* [Jianying Pro (China)](https://www.capcut.cn/) / [CapCut (international)](https://www.capcut.com/) — ByteDance’s video editor for Windows and macOS includes automatic captions, voiceovers, noise reduction, voice effects, AI avatars, and text-to-video generation.
-* [pitchboom.io](https://pitchboom.io) — makes motion-design video ads. Paste a product URL or describe it in two lines to generate a script, an editable storyboard for approval, voiceover in 34 languages, and background music. Supports common aspect ratios for TikTok, Reels, YouTube Shorts, and similar platforms. New users get 500 credits once, without a payment card. Subscriptions start at €30/month excluding VAT.
-* [Imagera](https://imagera.ai/) — a web workspace for images, video, voiceovers, and music. Use multiple image and video models side by side and see the credit cost before generating. Character, Object, and Location IDs keep a face, product, or setting consistent across images and clips. AI Smart Director turns a prompt into a multi-shot short with a storyboard, edits, music, and narration.
+* [OpenAI Sora (discontinued)](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) â€” OpenAIâ€™s video generation product. The website and app closed on April 26, 2026. The Sora 2 models and Videos API were retired on September 24 of the same year. The announcement explains how to export past work.
+* [Kling model](https://kling.kuaishou.com/) / [Kling AI](https://klingai.kuaishou.com/) â€” Kuaishouâ€™s model generates videos from text or images and extends existing clips. It can generate up to three minutes of HD video, earning it comparisons to Sora in China.
+* [Zhipu Ying](https://chatglm.cn/video) â€” Zhipu AIâ€™s video tool generates video from text or images and can animate old photos. It can generate 10-second, 4K videos at 60 frames per second. Free to use, with API access.
+* [Vidu](https://www.vidu.studio/) â€” developed by Professor Jun Zhuâ€™s team at Tsinghua University. It generates high-fidelity four- or eight-second clips at 1080p, with fast generation, consistent characters, and smooth motion in realistic or anime styles. Applications include games, film, and education.
+* [Luma Dream Machine](https://lumalabs.ai/dream-machine) â€” Luma AIâ€™s model generates five-second videos from text or images. Includes a free allowance.
+* [Jianying Pro (China)](https://www.capcut.cn/) / [CapCut (international)](https://www.capcut.com/) â€” ByteDanceâ€™s video editor for Windows and macOS includes automatic captions, voiceovers, noise reduction, voice effects, AI avatars, and text-to-video generation.
+* [pitchboom.io](https://pitchboom.io) â€” makes motion-design video ads. Paste a product URL or describe it in two lines to generate a script, an editable storyboard for approval, voiceover in 34 languages, and background music. Supports common aspect ratios for TikTok, Reels, YouTube Shorts, and similar platforms. New users get 500 credits once, without a payment card. Subscriptions start at â‚¬30/month excluding VAT.
+* [Imagera](https://imagera.ai/) â€” a web workspace for images, video, voiceovers, and music. Use multiple image and video models side by side and see the credit cost before generating. Character, Object, and Location IDs keep a face, product, or setting consistent across images and clips. AI Smart Director turns a prompt into a multi-shot short with a storyboard, edits, music, and narration.
 	* Pay with credits through a subscription or a one-time credit pack.
-* [BeatMV](https://beatmv.ai/) — upload a song to generate a storyboard and a music video cut to the beat. Keep characters consistent across shots, sync lyrics, and adjust individual shots. New accounts receive trial credits. Continued use is billed in credits.
-* [Angry Dance](https://angrydance.com/zh) — turn a portrait or pet photo into a short clip of dancing, hugging, or other actions. See the credit cost before generation and download without a watermark. One-time packs start at $6.99 for 500 credits.
-* [Twistavo](https://twistavo.com/) — an AI video studio for character swaps. Use one to four photos to replace a person in live-action footage or create virtual influencer videos. Models include Kling 3.0, Google Veo 3.1, and GPT Image 2.6. New users can generate one image or one video of up to five seconds for free without a payment card. Free video generation depends on the site’s daily capacity. Paid plans start at $3.99/month.
+* [BeatMV](https://beatmv.ai/) â€” upload a song to generate a storyboard and a music video cut to the beat. Keep characters consistent across shots, sync lyrics, and adjust individual shots. New accounts receive trial credits. Continued use is billed in credits.
+* [Angry Dance](https://angrydance.com/zh) â€” turn a portrait or pet photo into a short clip of dancing, hugging, or other actions. See the credit cost before generation and download without a watermark. One-time packs start at $6.99 for 500 credits.
+* [Twistavo](https://twistavo.com/) â€” an AI video studio for character swaps. Use one to four photos to replace a person in live-action footage or create virtual influencer videos. Models include Kling 3.0, Google Veo 3.1, and GPT Image 2.6. New users can generate one image or one video of up to five seconds for free without a payment card. Free video generation depends on the siteâ€™s daily capacity. Paid plans start at $3.99/month.
 
 ### 3D Modeling
 
-* [Zero-1-to-3 (zero123)](https://github.com/cvlab-columbia/zero123) — Columbia University’s open-source project for zero-shot 3D object generation from a single image.
-* [One-2-3-45](http://one-2-3-45.com/) — an open-source project that turns a single image into a 3D mesh in 45 seconds without per-shape optimization.
-* [Wonder3D](https://www.xxlong.site/Wonder3D/) — an open-source project that reconstructs a detailed, textured mesh from one image in two to three minutes using consistent multi-view normal maps and corresponding color images.
-* [Stable Zero123](https://stability.ai/stable-3d) — Stability AI’s open-source model generates high-quality 3D objects from a single image and integrates into ComfyUI workflows.
-* [DreamGaussian](https://dreamgaussian.github.io/) — an open-source project that uses generative Gaussian splatting for efficient 3D content creation.
-* [Tripo AI](https://www.tripo3d.ai/) — generate downloadable, high-quality 3D models from text or images. Includes a free allowance.
-* [Genie](https://lumalabs.ai/genie) — Luma AI’s text-to-3D tool, available through Discord.
-* [Luma AI](https://lumalabs.ai/dashboard/captures) — reconstruct a 3D scene from video. Follow the capture instructions and film all the way around an object with a handheld device. Available on the web and iOS.
-* [3D-Agent](https://3d-agent.com/blender-ai) — a desktop agent for Blender that models objects, creates materials, sets up lighting, animates, and renders in the current scene from natural-language instructions. It can also retopologize existing meshes. Requires Blender 4.2 or later on macOS or Windows. Paid subscription with no free trial.
-* [objekto.io](https://objekto.io/en) — a French AI design and manufacturing service that turns a description, photo, or sketch into a physical object. It designs a 3D-printable model part by part, checks printability, and supplies an exploded view, parts list, and assembly guide. An industrial 3D printing workshop makes and ships the object, initially within France only. New accounts get 2,500 credits once, without a payment card. French subscriptions start at €29/month including VAT. Physical printing costs extra.
+* [Zero-1-to-3 (zero123)](https://github.com/cvlab-columbia/zero123) â€” Columbia Universityâ€™s open-source project for zero-shot 3D object generation from a single image.
+* [One-2-3-45](http://one-2-3-45.com/) â€” an open-source project that turns a single image into a 3D mesh in 45 seconds without per-shape optimization.
+* [Wonder3D](https://www.xxlong.site/Wonder3D/) â€” an open-source project that reconstructs a detailed, textured mesh from one image in two to three minutes using consistent multi-view normal maps and corresponding color images.
+* [Stable Zero123](https://stability.ai/stable-3d) â€” Stability AIâ€™s open-source model generates high-quality 3D objects from a single image and integrates into ComfyUI workflows.
+* [DreamGaussian](https://dreamgaussian.github.io/) â€” an open-source project that uses generative Gaussian splatting for efficient 3D content creation.
+* [Tripo AI](https://www.tripo3d.ai/) â€” generate downloadable, high-quality 3D models from text or images. Includes a free allowance.
+* [Genie](https://lumalabs.ai/genie) â€” Luma AIâ€™s text-to-3D tool, available through Discord.
+* [Luma AI](https://lumalabs.ai/dashboard/captures) â€” reconstruct a 3D scene from video. Follow the capture instructions and film all the way around an object with a handheld device. Available on the web and iOS.
+* [3D-Agent](https://3d-agent.com/blender-ai) â€” a desktop agent for Blender that models objects, creates materials, sets up lighting, animates, and renders in the current scene from natural-language instructions. It can also retopologize existing meshes. Requires Blender 4.2 or later on macOS or Windows. Paid subscription with no free trial.
+* [objekto.io](https://objekto.io/en) â€” a French AI design and manufacturing service that turns a description, photo, or sketch into a physical object. It designs a 3D-printable model part by part, checks printability, and supplies an exploded view, parts list, and assembly guide. An industrial 3D printing workshop makes and ships the object, initially within France only. New accounts get 2,500 credits once, without a payment card. French subscriptions start at â‚¬29/month including VAT. Physical printing costs extra.
 
 ### AI Avatars, Audio-Driven Video, and Text-to-Speech
 
 > TTS stands for *text-to-speech*.
 
-* [Fish Audio](https://fish.audio/zh-CN/) — multilingual audio tools for text-to-speech (TTS) and automatic speech recognition (ASR), including Chinese and English.
-* [FlowSpeech](https://flowspeech.io/) — context-aware text-to-speech with control over emotion and pauses and a choice of over 30 voices for natural narration and multi-character dialogue.
-* [Wondershare Virbo](https://virbo.wondershare.cn/) — turn a script into a video presented by an AI avatar in one click.
+* [Fish Audio](https://fish.audio/zh-CN/) â€” multilingual audio tools for text-to-speech (TTS) and automatic speech recognition (ASR), including Chinese and English.
+* [FlowSpeech](https://flowspeech.io/) â€” context-aware text-to-speech with control over emotion and pauses and a choice of over 30 voices for natural narration and multi-character dialogue.
+* [Wondershare Virbo](https://virbo.wondershare.cn/) â€” turn a script into a video presented by an AI avatar in one click.
 * Jianying can generate videos with an AI avatar presenting a script.
-* [HeyGen](https://www.heygen.com/) — create AI presenter videos, translate videos, and clone voices.
-* [ElevenLabs](https://elevenlabs.io/) — text-to-speech, sound effects from text descriptions, voice cloning, and video translation and dubbing. An API is available.
-* [EMO](https://humanaigc.github.io/emote-portrait-alive/) — Alibaba’s model turns a portrait and an audio track into a video with natural mouth movements and facial expressions.
-* [CosyVoice](https://github.com/QwenAudio/CosyVoice) — multilingual speech synthesis and zero-shot voice cloning. Supports Chinese dialects, cross-lingual cloning, streaming input and output, and instructions for emotion and speaking rate. The code and model weights are public and can run locally. The code uses the Apache 2.0 license.
-* [ChatTTS](https://github.com/2noise/ChatTTS/blob/main/docs/cn/README.md) — an open-source Chinese and English text-to-speech model. Control pauses and laughter to produce natural, fluent speech.
-* [ChatTTS webUI](https://github.com/jianchang512/ChatTTS-ui) — a simple open-source local web interface for synthesizing speech with ChatTTS. It can also serve other applications through an API.
-* [Seed-TTS](https://bytedancespeech.github.io/seedtts_tech_report/) — ByteDance’s speech generation models support speaker fine-tuning, expressive TTS, voice and emotion conversion, new speech conditioned on a recording, speech editing, and speed control. Potential uses include audiobooks and translated videos. The models are closed source, and the research release appears to have no publicly usable product.
+* [HeyGen](https://www.heygen.com/) â€” create AI presenter videos, translate videos, and clone voices.
+* [ElevenLabs](https://elevenlabs.io/) â€” text-to-speech, sound effects from text descriptions, voice cloning, and video translation and dubbing. An API is available.
+* [EMO](https://humanaigc.github.io/emote-portrait-alive/) â€” Alibabaâ€™s model turns a portrait and an audio track into a video with natural mouth movements and facial expressions.
+* [CosyVoice](https://github.com/QwenAudio/CosyVoice) â€” multilingual speech synthesis and zero-shot voice cloning. Supports Chinese dialects, cross-lingual cloning, streaming input and output, and instructions for emotion and speaking rate. The code and model weights are public and can run locally. The code uses the Apache 2.0 license.
+* [ChatTTS](https://github.com/2noise/ChatTTS/blob/main/docs/cn/README.md) â€” an open-source Chinese and English text-to-speech model. Control pauses and laughter to produce natural, fluent speech.
+* [ChatTTS webUI](https://github.com/jianchang512/ChatTTS-ui) â€” a simple open-source local web interface for synthesizing speech with ChatTTS. It can also serve other applications through an API.
+* [Seed-TTS](https://bytedancespeech.github.io/seedtts_tech_report/) â€” ByteDanceâ€™s speech generation models support speaker fine-tuning, expressive TTS, voice and emotion conversion, new speech conditioned on a recording, speech editing, and speed control. Potential uses include audiobooks and translated videos. The models are closed source, and the research release appears to have no publicly usable product.
 * Jianying offers voice cloning for your own voice only.
-* [Microsoft Azure AI Speech](https://azure.microsoft.com/zh-cn/products/ai-services/ai-speech/) — a cloud service for speech-to-text, text-to-speech, speech translation, and speaker identification.
-* [LivePortrait](https://github.com/KwaiVGI/LivePortrait) — Kuaishou’s open-source portrait animation model transfers facial movements from a driving video to a still image or another video. [Online demo](https://huggingface.co/spaces/KwaiVGI/LivePortrait).
-* [ReSyncer](https://guanjz20.github.io/projects/ReSyncer/) — a research project that generates natural lip-sync from speech and a video template for applications such as AI avatars. Only the research paper is available, with no public product.
-* [MaskGCT](https://maskgct.github.io/) — an open-source voice cloning model from The Chinese University of Hong Kong, Shenzhen and Guangzhou Quwan Network Technology. Its zero-shot TTS can clone a voice from a one-second sample. [Online demo](https://huggingface.co/spaces/amphion/maskgct).
-* [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human) — an open-source, lightweight talking-avatar model that runs in real time on mobile devices.
-* [NanoAvatar](https://github.com/wpydcr/NanoAvatar) — generate high-fidelity talking-avatar videos from audio on an Android phone without a cloud GPU. The code, weights, and APK are public, and you can record audio and try it offline.
-* [clone-voice](https://github.com/jianchang512/clone-voice) — an open-source web interface for creating recordings in your own voice or another reference voice. Supports Windows, macOS, and Linux.
+* [Microsoft Azure AI Speech](https://azure.microsoft.com/zh-cn/products/ai-services/ai-speech/) â€” a cloud service for speech-to-text, text-to-speech, speech translation, and speaker identification.
+* [LivePortrait](https://github.com/KwaiVGI/LivePortrait) â€” Kuaishouâ€™s open-source portrait animation model transfers facial movements from a driving video to a still image or another video. [Online demo](https://huggingface.co/spaces/KwaiVGI/LivePortrait).
+* [ReSyncer](https://guanjz20.github.io/projects/ReSyncer/) â€” a research project that generates natural lip-sync from speech and a video template for applications such as AI avatars. Only the research paper is available, with no public product.
+* [MaskGCT](https://maskgct.github.io/) â€” an open-source voice cloning model from The Chinese University of Hong Kong, Shenzhen and Guangzhou Quwan Network Technology. Its zero-shot TTS can clone a voice from a one-second sample. [Online demo](https://huggingface.co/spaces/amphion/maskgct).
+* [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human) â€” an open-source, lightweight talking-avatar model that runs in real time on mobile devices.
+* [NanoAvatar](https://github.com/wpydcr/NanoAvatar) â€” generate high-fidelity talking-avatar videos from audio on an Android phone without a cloud GPU. The code, weights, and APK are public, and you can record audio and try it offline.
+* [clone-voice](https://github.com/jianchang512/clone-voice) â€” an open-source web interface for creating recordings in your own voice or another reference voice. Supports Windows, macOS, and Linux.
 
 ### Online Stable Diffusion Tools
 
-* [Leonardo.Ai](https://leonardo.ai/) — an accessible image platform built on Stable Diffusion that integrates SD extensions, offers pretrained models, and lets you train your own. Includes a free allowance.
-* [eSheep](https://www.esheep.com/) — try WebUI and ComfyUI online. New users get 100 credits. Every 100 credits are worth CN¥1.
-* [NetEase AI Design Studio](https://sd.study.163.com/) — a hosted WebUI with model training and 10 free uses per day.
-* [LibLib AI](https://www.liblib.art/) — a hosted WebUI with model training and 300 free credits per day.
-* [Cephalon Cloud](https://cephalon.cloud/) — deploy your own WebUI and ComfyUI in the cloud with one click. New users get 2,000 credits. Every 1,000 credits are worth CN¥1.
-* [Jimeng AI](https://jimeng.jianying.com/ai-tool/home) — ByteDance’s online image generation platform focuses on ease of use and free access. Previously called Dreamina.
+* [Leonardo.Ai](https://leonardo.ai/) â€” an accessible image platform built on Stable Diffusion that integrates SD extensions, offers pretrained models, and lets you train your own. Includes a free allowance.
+* [eSheep](https://www.esheep.com/) â€” try WebUI and ComfyUI online. New users get 100 credits. Every 100 credits are worth CNÂ¥1.
+* [NetEase AI Design Studio](https://sd.study.163.com/) â€” a hosted WebUI with model training and 10 free uses per day.
+* [LibLib AI](https://www.liblib.art/) â€” a hosted WebUI with model training and 300 free credits per day.
+* [Cephalon Cloud](https://cephalon.cloud/) â€” deploy your own WebUI and ComfyUI in the cloud with one click. New users get 2,000 credits. Every 1,000 credits are worth CNÂ¥1.
+* [Jimeng AI](https://jimeng.jianying.com/ai-tool/home) â€” ByteDanceâ€™s online image generation platform focuses on ease of use and free access. Previously called Dreamina.
 
 ### Music and Songwriting
 
-* [Suno](https://suno.com/) — describe the song you want and Suno writes the lyrics, composes the music, and generates the vocals.
-* [Tiangong AI Music (SkyMusic)](https://www.tiangong.cn/music) — create music from a title, lyrics, or reference audio. The AI can also help write lyrics.
-* [Tera Studio](https://terastudio.co/zh-hans/) — clone a singing voice and use it for covers. Train a voice on about one to two minutes of singing, then convert an existing song’s vocals to that voice. New accounts get two free full-song previews on the site, up to four minutes each, without a payment card. Downloads cost extra.
-* [BeatMusic](https://beatmusic.ai/) — generate songs with vocals from a description or lyrics, create instrumentals, extend songs, or make covers. A free trial is available. Continued use is billed in credits.
+* [Suno](https://suno.com/) â€” describe the song you want and Suno writes the lyrics, composes the music, and generates the vocals.
+* [Tiangong AI Music (SkyMusic)](https://www.tiangong.cn/music) â€” create music from a title, lyrics, or reference audio. The AI can also help write lyrics.
+* [Tera Studio](https://terastudio.co/zh-hans/) â€” clone a singing voice and use it for covers. Train a voice on about one to two minutes of singing, then convert an existing songâ€™s vocals to that voice. New accounts get two free full-song previews on the site, up to four minutes each, without a payment card. Downloads cost extra.
+* [BeatMusic](https://beatmusic.ai/) â€” generate songs with vocals from a description or lyrics, create instrumentals, extend songs, or make covers. A free trial is available. Continued use is billed in credits.
 
 ### Audio and Video Processing
 
-* [vocal-separate](https://github.com/jianchang512/vocal-separate) — a minimal open-source tool for separating vocals from background music. Use its local web interface offline.
-* [pyVideoTrans](https://pyvideotrans.com/) — open-source video translation software that generates and translates subtitles, creates a dub, and combines the tracks into a new subtitled and dubbed video in one workflow.
-* [VoxSail](https://voxsail.com/zh/) — localize existing audio or video in a web workspace that combines transcription, subtitle translation, AI dubbing, and human review. Depending on the project type, export video, audio, transcripts, or SRT/ASS subtitles. A one-time credit allowance is available. Continued use requires a subscription, and subscribers can buy extra credits.
-* [GVS subtitle extractor](https://pyvideotrans.com/aiocr) — recognizes and extracts Chinese and English subtitles burned into video frames.
-* [OpenAI Whisper](https://github.com/openai/whisper) — an open-source multilingual speech recognition model. Transcribe interviews, podcasts, and videos locally, export subtitles in SRT or VTT, or translate speech in other languages into English. Both code and weights are MIT-licensed.
-* [OpenAI transcription API](https://developers.openai.com/api/docs/guides/transcription) — use `gpt-transcribe` to transcribe an existing recording or `gpt-live-transcribe` for real-time captions from a microphone or live stream. Hosted by OpenAI and billed by usage.
-* [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/) — use Whisper in the browser to generate SRT or VTT subtitles for MP4, MOV, and WebM videos. Adjust individual subtitle timings before downloading. The video stays on your device, and the model downloads once on first use. Free, ad-supported, and requires no account.
+* [vocal-separate](https://github.com/jianchang512/vocal-separate) â€” a minimal open-source tool for separating vocals from background music. Use its local web interface offline.
+* [pyVideoTrans](https://pyvideotrans.com/) â€” open-source video translation software that generates and translates subtitles, creates a dub, and combines the tracks into a new subtitled and dubbed video in one workflow.
+* [VoxSail](https://voxsail.com/zh/) â€” localize existing audio or video in a web workspace that combines transcription, subtitle translation, AI dubbing, and human review. Depending on the project type, export video, audio, transcripts, or SRT/ASS subtitles. A one-time credit allowance is available. Continued use requires a subscription, and subscribers can buy extra credits.
+* [GVS subtitle extractor](https://pyvideotrans.com/aiocr) â€” recognizes and extracts Chinese and English subtitles burned into video frames.
+* [OpenAI Whisper](https://github.com/openai/whisper) â€” an open-source multilingual speech recognition model. Transcribe interviews, podcasts, and videos locally, export subtitles in SRT or VTT, or translate speech in other languages into English. Both code and weights are MIT-licensed.
+* [OpenAI transcription API](https://developers.openai.com/api/docs/guides/transcription) â€” use `gpt-transcribe` to transcribe an existing recording or `gpt-live-transcribe` for real-time captions from a microphone or live stream. Hosted by OpenAI and billed by usage.
+* [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/) â€” use Whisper in the browser to generate SRT or VTT subtitles for MP4, MOV, and WebM videos. Adjust individual subtitle timings before downloading. The video stays on your device, and the model downloads once on first use. Free, ad-supported, and requires no account.
 
 ### Other Creative Tools
 
-* [Shencai](https://www.ishencai.com/) has closed. Its international counterpart, [PromeAI](https://www.promeai.pro/), still offers image generation and editing. See the closure notice on Shencai’s website.
-* [DomoAI](https://domoai.app/) — restyle existing footage as Japanese anime, pixel art, an oil painting, or Pixar-style 3D animation. Also supports text-to-image, image-to-image, and image-to-video generation. Includes a free allowance.
-* [Comic AI](https://comicai.ai/) — an AI comic creation tool with a free allowance.
-* [Logo Diffusion](https://logodiffusion.com/) — generate logos from prompts or images, revise them with text instructions, refine a hand-drawn sketch, or convert a 2D design to 3D. Includes a free allowance.
-* [AutoPod](https://www.autopod.fm/) — a Premiere Pro plugin that automates multicamera editing and cuts pauses.
-* [Canva](https://www.canva.cn/) — an established online design tool with a large library of templates and design elements and support for AI-assisted design.
-* [FaceSwap](https://faceswap.so/) — swap faces in photos or videos, including multiple faces in one image. Includes a free allowance.
-* [Remaker - Face Swap Online Free](https://remaker.ai/face-swap-free/) — a free online tool for swapping faces in photos.
-* [Huiwa](https://www.ihuiwa.com/) — Alibaba’s tool for generating e-commerce product photos that show AI fashion models wearing selected outfits.
-* [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
-* [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
+* [Shencai](https://www.ishencai.com/) has closed. Its international counterpart, [PromeAI](https://www.promeai.pro/), still offers image generation and editing. See the closure notice on Shencaiâ€™s website.
+* [DomoAI](https://domoai.app/) â€” restyle existing footage as Japanese anime, pixel art, an oil painting, or Pixar-style 3D animation. Also supports text-to-image, image-to-image, and image-to-video generation. Includes a free allowance.
+* [Comic AI](https://comicai.ai/) â€” an AI comic creation tool with a free allowance.
+* [Logo Diffusion](https://logodiffusion.com/) â€” generate logos from prompts or images, revise them with text instructions, refine a hand-drawn sketch, or convert a 2D design to 3D. Includes a free allowance.
+* [AutoPod](https://www.autopod.fm/) â€” a Premiere Pro plugin that automates multicamera editing and cuts pauses.
+* [Canva](https://www.canva.cn/) â€” an established online design tool with a large library of templates and design elements and support for AI-assisted design.
+* [FaceSwap](https://faceswap.so/) â€” swap faces in photos or videos, including multiple faces in one image. Includes a free allowance.
+* [Remaker - Face Swap Online Free](https://remaker.ai/face-swap-free/) â€” a free online tool for swapping faces in photos.
+* [Huiwa](https://www.ihuiwa.com/) â€” Alibabaâ€™s tool for generating e-commerce product photos that show AI fashion models wearing selected outfits.
+* [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) â€” an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
+* [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) â€” an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
 
 This list is updated regularly.
 
@@ -378,123 +379,123 @@ This list is updated regularly.
 > These tools carry out multi-step tasks using a browser, files, a terminal, and external services. They can remember earlier work, use tools, and keep working in the background between conversations. What each can do depends on its models, tools, and account permissions.
 
 * Run locally or self-host
-	* [OpenClaw (formerly Clawdbot / Moltbot)](https://openclaw.ai/) — an open-source personal assistant that runs on your computer or server. Assign tasks through WhatsApp, Telegram, Slack, Discord, and other chat services. Supports memory, tool extensions, and automation. It went viral in early 2026. In August, [GitHub called it the fastest-growing project in the platform’s history](https://github.blog/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/). The [MIT-licensed software](https://github.com/openclaw/openclaw) is free. Models and external services may charge for usage.
-	* [Hermes Agent](https://hermes-agent.nousresearch.com/) — Nous Research’s open-source general-purpose agent runs locally or on a server and works through a terminal, desktop app, or chat platform. It maintains long-term memory and saves what it learns from tasks as reusable skills. A [hands-on comparison](https://www.techradar.com/pro/how-to-automate-workflows-using-open-source-ai-agents) highlighted it alongside OpenClaw and singled out the way it learns from repeated tasks. The [source code](https://github.com/NousResearch/hermes-agent) is MIT-licensed. Model services are billed separately.
-	* [goose](https://goose-docs.ai/) — an open-source general-purpose agent started by Block. Its desktop app, CLI, and API connect to browsers, databases, and productivity tools through MCP extensions for coding, research, data analysis, and automation. An early adopter of MCP, goose was a [founding contribution](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation) to the Linux Foundation’s Agentic AI Foundation. Apache-2.0-licensed and compatible with hosted or local models.
-	* [CowAgent](https://cowagent.ai/) — an open-source personal assistant available as a desktop app or for deployment on your own computer or server. It supports planning, long-term memory, knowledge bases, skills, MCP, and multiple agents working together. Connect it to WeChat, WeCom, Feishu, DingTalk, QQ, Telegram, Slack, and multiple model providers. A mobile app is in public beta. The [MIT-licensed software](https://github.com/zhayujie/CowAgent) is free. Model services are billed separately.
-	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) — run model chats, image and video generation, document Q&A, Whisper transcription, and voice mode locally on macOS, Windows, or Linux. Includes MCP support and a local OpenAI-compatible API. Inference runs on your machine. Core features are free without an account under AGPL-3.0-only. A closed-source Pro edition adds screen memory and meeting transcription, with a one-time purchase or monthly subscription.
+	* [OpenClaw (formerly Clawdbot / Moltbot)](https://openclaw.ai/) â€” an open-source personal assistant that runs on your computer or server. Assign tasks through WhatsApp, Telegram, Slack, Discord, and other chat services. Supports memory, tool extensions, and automation. It went viral in early 2026. In August, [GitHub called it the fastest-growing project in the platformâ€™s history](https://github.blog/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/). The [MIT-licensed software](https://github.com/openclaw/openclaw) is free. Models and external services may charge for usage.
+	* [Hermes Agent](https://hermes-agent.nousresearch.com/) â€” Nous Researchâ€™s open-source general-purpose agent runs locally or on a server and works through a terminal, desktop app, or chat platform. It maintains long-term memory and saves what it learns from tasks as reusable skills. A [hands-on comparison](https://www.techradar.com/pro/how-to-automate-workflows-using-open-source-ai-agents) highlighted it alongside OpenClaw and singled out the way it learns from repeated tasks. The [source code](https://github.com/NousResearch/hermes-agent) is MIT-licensed. Model services are billed separately.
+	* [goose](https://goose-docs.ai/) â€” an open-source general-purpose agent started by Block. Its desktop app, CLI, and API connect to browsers, databases, and productivity tools through MCP extensions for coding, research, data analysis, and automation. An early adopter of MCP, goose was a [founding contribution](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation) to the Linux Foundationâ€™s Agentic AI Foundation. Apache-2.0-licensed and compatible with hosted or local models.
+	* [CowAgent](https://cowagent.ai/) â€” an open-source personal assistant available as a desktop app or for deployment on your own computer or server. It supports planning, long-term memory, knowledge bases, skills, MCP, and multiple agents working together. Connect it to WeChat, WeCom, Feishu, DingTalk, QQ, Telegram, Slack, and multiple model providers. A mobile app is in public beta. The [MIT-licensed software](https://github.com/zhayujie/CowAgent) is free. Model services are billed separately.
+	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) â€” run model chats, image and video generation, document Q&A, Whisper transcription, and voice mode locally on macOS, Windows, or Linux. Includes MCP support and a local OpenAI-compatible API. Inference runs on your machine. Core features are free without an account under AGPL-3.0-only. A closed-source Pro edition adds screen memory and meeting transcription, with a one-time purchase or monthly subscription.
 * Cloud-hosted agents
-	* [ChatGPT dots](https://chatgpt.com/dots/) — personal AI assistants for ongoing tasks. Each dot has a cloud computer and browser, can connect to calendars and email, and can follow up periodically via ChatGPT, text message, or email. According to the [release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), individual users must be 18 or older and on Plus or Pro in a supported region. Business and Enterprise also offer access.
-	* [Muse AI](https://muse.ai/) — Meta’s personal agent uses a browser and apps in a dedicated cloud VM for email, scheduling, shopping, and long-term goals. Assign tasks from the Muse app or WhatsApp. Following its September 2026 launch, a [hands-on review](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable) praised its handling of everyday tasks while questioning the personal data and account permissions involved. Meta’s [announcement](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) describes the initial US launch. Availability elsewhere varies.
-	* [Grok Bot](https://x.ai/bot) — a persistent cloud agent with its own browser, filesystem, terminal, and memory. It can work across apps, collaborate with other bots, learn from demonstrations, and run scheduled tasks. The beta opened in August 2026. Early users [praised its ability to get work done](https://www.reddit.com/r/cursor/comments/1vvx2fg/is_grok_bot_worth_it/) and [reported high usage costs](https://www.reddit.com/r/GrokAiDiscussion/comments/1w7vosc/grok_bot_is_expensive/). See the [documentation](https://docs.x.ai/grok-bot/overview) for supported platforms, subscriptions, and account requirements.
-	* [Manus](https://manus.im/) — a general-purpose cloud agent for research, data analysis, website development, and document creation, with desktop, mobile, and automation features. Its March 2025 demos of an agent carrying out complex tasks on its own brought general-purpose agents to a wider audience. [Manus 2.0](https://manus.im/blog/introducing-manus-2-0) brings documents, spreadsheets, slides, websites, and video into one workspace. Service allowances and cloud resources are billed by plan.
-	* [Genspark](https://www.genspark.ai/) — an AI workspace built around a general-purpose agent for research, slides, spreadsheets, and tasks that use external tools. Its 2025 Super Agent demos attracted attention for completing a task from a single instruction and making calls on the user’s behalf. [Product examples](https://www.genspark.ai/blog/genspark-less-control-more-tools). [Genspark Claw](https://www.genspark.ai/genspark-claw) combines an always-on cloud computer, memory, and chat channels into a personal assistant.
+	* [ChatGPT dots](https://chatgpt.com/dots/) â€” personal AI assistants for ongoing tasks. Each dot has a cloud computer and browser, can connect to calendars and email, and can follow up periodically via ChatGPT, text message, or email. According to the [release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), individual users must be 18 or older and on Plus or Pro in a supported region. Business and Enterprise also offer access.
+	* [Muse AI](https://muse.ai/) â€” Metaâ€™s personal agent uses a browser and apps in a dedicated cloud VM for email, scheduling, shopping, and long-term goals. Assign tasks from the Muse app or WhatsApp. Following its September 2026 launch, a [hands-on review](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable) praised its handling of everyday tasks while questioning the personal data and account permissions involved. Metaâ€™s [announcement](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) describes the initial US launch. Availability elsewhere varies.
+	* [Grok Bot](https://x.ai/bot) â€” a persistent cloud agent with its own browser, filesystem, terminal, and memory. It can work across apps, collaborate with other bots, learn from demonstrations, and run scheduled tasks. The beta opened in August 2026. Early users [praised its ability to get work done](https://www.reddit.com/r/cursor/comments/1vvx2fg/is_grok_bot_worth_it/) and [reported high usage costs](https://www.reddit.com/r/GrokAiDiscussion/comments/1w7vosc/grok_bot_is_expensive/). See the [documentation](https://docs.x.ai/grok-bot/overview) for supported platforms, subscriptions, and account requirements.
+	* [Manus](https://manus.im/) â€” a general-purpose cloud agent for research, data analysis, website development, and document creation, with desktop, mobile, and automation features. Its March 2025 demos of an agent carrying out complex tasks on its own brought general-purpose agents to a wider audience. [Manus 2.0](https://manus.im/blog/introducing-manus-2-0) brings documents, spreadsheets, slides, websites, and video into one workspace. Service allowances and cloud resources are billed by plan.
+	* [Genspark](https://www.genspark.ai/) â€” an AI workspace built around a general-purpose agent for research, slides, spreadsheets, and tasks that use external tools. Its 2025 Super Agent demos attracted attention for completing a task from a single instruction and making calls on the userâ€™s behalf. [Product examples](https://www.genspark.ai/blog/genspark-less-control-more-tools). [Genspark Claw](https://www.genspark.ai/genspark-claw) combines an always-on cloud computer, memory, and chat channels into a personal assistant.
 
 ### Platforms and Directories
 
-* [Poe](https://poe.com/) — chat with models from different providers or customize a bot with prompts. Each bot consumes points at its own rate. Free users get points daily, and subscriptions raise the allowance. [How Poe points work](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs/).
-* [Whizi](https://whizi.io/) — switch between GPT, Claude, Gemini, and other models in the same conversation, compare answers side by side, and import ChatGPT or Claude chat histories. Available on the web, iOS, and Android, with models and allowances varying by plan. Paid plans start at $15.99/month. A seven-day paid trial starts at $0.99.
-* [FlowGPT](https://flowgpt.com/) — discover and publish community-built AI apps. Browse prompts, character chats, games, image generators, and coding tools by use case.
-* [Character.AI](https://beta.character.ai/) — chat with AI characters based on public figures, anime characters, video game characters, and more.
-* Coze is ByteDance’s platform for building AI chatbots and apps. Users with or without programming experience can quickly build a bot for a specific task and publish it to major social platforms.
+* [Poe](https://poe.com/) â€” chat with models from different providers or customize a bot with prompts. Each bot consumes points at its own rate. Free users get points daily, and subscriptions raise the allowance. [How Poe points work](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs/).
+* [Whizi](https://whizi.io/) â€” switch between GPT, Claude, Gemini, and other models in the same conversation, compare answers side by side, and import ChatGPT or Claude chat histories. Available on the web, iOS, and Android, with models and allowances varying by plan. Paid plans start at $15.99/month. A seven-day paid trial starts at $0.99.
+* [FlowGPT](https://flowgpt.com/) â€” discover and publish community-built AI apps. Browse prompts, character chats, games, image generators, and coding tools by use case.
+* [Character.AI](https://beta.character.ai/) â€” chat with AI characters based on public figures, anime characters, video game characters, and more.
+* Coze is ByteDanceâ€™s platform for building AI chatbots and apps. Users with or without programming experience can quickly build a bot for a specific task and publish it to major social platforms.
 	* International site: https://www.coze.com/
 	* China site: https://www.coze.cn/
 	* Chinese documentation for the international edition: https://www.coze.com/docs/zh_cn/welcome.html
 	* Chinese documentation for the China edition: https://www.coze.cn/docs/guides/welcome
-* [Toolify.ai](https://www.toolify.ai/) — a directory of AI tools organized by category.
-* [There's An AI For That (TAAFT)](https://theresanaiforthat.com/) — describe a task to find AI tools that can do it.
-* [RespawnStack](https://respawnstack.com/) — a curated directory of AI tools for game developers.
-* [WayToAGI](https://www.waytoagi.com/) — a searchable directory of AI tools, including websites and GPTs, organized by category.
-* [CodeTrendy](https://codetrendy.com/) — a directory of products and SaaS offerings, including AI tools. Browse categories, popular listings, and alternatives. AI assistants can search through a free, read-only MCP interface without an account or API key. Product submission is free. Paid promotion is available, and paid Verified listings get priority in MCP search results.
-* [forkalt](https://forkalt.com/) — a directory of open-source or free alternatives to paid AI and professional software, with side-by-side model comparisons.
-* [Creati.ai](https://creati.ai/) — a directory of more than 28,000 AI tools and agents in nine languages, with daily AI news and monthly rankings. Submitting a product requires payment.
-* [Tool Use Cases](https://tools.lalipublications.com/) — a free directory organized around 30 tasks, including vibe coding, coding agents, debugging, and audio and video production. Each entry includes a short description and official pricing information.
-* [ChandlerAi](https://chandler.bet/) — a third-party chat and writing assistant with examples such as drafting email. Paid plans include a monthly query allowance. [How credits work](https://chandler.bet/FAQ/how-do-credits-work.html).
+* [Toolify.ai](https://www.toolify.ai/) â€” a directory of AI tools organized by category.
+* [There's An AI For That (TAAFT)](https://theresanaiforthat.com/) â€” describe a task to find AI tools that can do it.
+* [RespawnStack](https://respawnstack.com/) â€” a curated directory of AI tools for game developers.
+* [WayToAGI](https://www.waytoagi.com/) â€” a searchable directory of AI tools, including websites and GPTs, organized by category.
+* [CodeTrendy](https://codetrendy.com/) â€” a directory of products and SaaS offerings, including AI tools. Browse categories, popular listings, and alternatives. AI assistants can search through a free, read-only MCP interface without an account or API key. Product submission is free. Paid promotion is available, and paid Verified listings get priority in MCP search results.
+* [forkalt](https://forkalt.com/) â€” a directory of open-source or free alternatives to paid AI and professional software, with side-by-side model comparisons.
+* [Creati.ai](https://creati.ai/) â€” a directory of more than 28,000 AI tools and agents in nine languages, with daily AI news and monthly rankings. Submitting a product requires payment.
+* [Tool Use Cases](https://tools.lalipublications.com/) â€” a free directory organized around 30 tasks, including vibe coding, coding agents, debugging, and audio and video production. Each entry includes a short description and official pricing information.
+* [ChandlerAi](https://chandler.bet/) â€” a third-party chat and writing assistant with examples such as drafting email. Paid plans include a monthly query allowance. [How credits work](https://chandler.bet/FAQ/how-do-credits-work.html).
 
 ### Image Editing, Graphic Design, and UI Design
 
-* [Vectorizer.AI](https://vectorizer.ai/) — an online tool that uses AI to convert raster images to vectors, such as PNG to SVG. A subscription is now required ($10/month).
-* [Galileo](https://www.usegalileo.ai/) — generate UI mockups from prompts and export them to Figma.
-* [Kite](https://kite.new/) — a design tool where teams and AI agents collaborate on editable layers in real time through MCP. Use components and auto layout, then copy frames into Figma or export them as HTML, React, or Tailwind code. Bring your own AI agent account or subscription. Available on macOS, Windows, and the web. The free plan allows unlimited editors, three files, and 100 agent actions per day. Pro costs $16 per editor per month billed annually, or $20 billed monthly.
-* [CoverNice](https://covernice.com/) — design covers for Amazon KDP. Generate editable concepts from a book title and description. The tool calculates spine width based on trim size, page count, and paper type, then exports a 300 dpi wraparound paperback cover PDF with bleed and safe areas, or a 1600×2560 e-book cover. It handles covers only, excluding interiors and EPUB files. The spine calculator requires no account. AI generation uses credits, and exported AI-generated background images carry a watermark until you buy credits.
-* [Magnific AI](https://magnific.ai/) — upscale images and enhance detail.
-* [igly.ai](https://igly.ai) — an online image editor for product photos, design assets, and social media images. Features include background removal, inpainting, upscaling, and generative fill.
-* [Photoroom](https://www.photoroom.com/zh) — an online photo editor. Free users can remove backgrounds, erase objects, and enhance photos.
-* [Enhance.Place](https://enhance.place/) — enhance images and video. The web tool upscales one JPG, PNG, or WebP image for free without login and uploads it to a server for processing. Inputs can be up to 6 MB and 8 megapixels. It offers 2× upscaling, or 4× for images up to 2 megapixels. The Windows 10/11 app uses your GPU to upscale, denoise, and restore photos and videos in batches. Exporting from the app requires a subscription.
+* [Vectorizer.AI](https://vectorizer.ai/) â€” an online tool that uses AI to convert raster images to vectors, such as PNG to SVG. A subscription is now required ($10/month).
+* [Galileo](https://www.usegalileo.ai/) â€” generate UI mockups from prompts and export them to Figma.
+* [Kite](https://kite.new/) â€” a design tool where teams and AI agents collaborate on editable layers in real time through MCP. Use components and auto layout, then copy frames into Figma or export them as HTML, React, or Tailwind code. Bring your own AI agent account or subscription. Available on macOS, Windows, and the web. The free plan allows unlimited editors, three files, and 100 agent actions per day. Pro costs $16 per editor per month billed annually, or $20 billed monthly.
+* [CoverNice](https://covernice.com/) â€” design covers for Amazon KDP. Generate editable concepts from a book title and description. The tool calculates spine width based on trim size, page count, and paper type, then exports a 300 dpi wraparound paperback cover PDF with bleed and safe areas, or a 1600Ã—2560 e-book cover. It handles covers only, excluding interiors and EPUB files. The spine calculator requires no account. AI generation uses credits, and exported AI-generated background images carry a watermark until you buy credits.
+* [Magnific AI](https://magnific.ai/) â€” upscale images and enhance detail.
+* [igly.ai](https://igly.ai) â€” an online image editor for product photos, design assets, and social media images. Features include background removal, inpainting, upscaling, and generative fill.
+* [Photoroom](https://www.photoroom.com/zh) â€” an online photo editor. Free users can remove backgrounds, erase objects, and enhance photos.
+* [Enhance.Place](https://enhance.place/) â€” enhance images and video. The web tool upscales one JPG, PNG, or WebP image for free without login and uploads it to a server for processing. Inputs can be up to 6 MB and 8 megapixels. It offers 2Ã— upscaling, or 4Ã— for images up to 2 megapixels. The Windows 10/11 app uses your GPU to upscale, denoise, and restore photos and videos in batches. Exporting from the app requires a subscription.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
 ### Writing and Presentations
 
-* [Notion AI](https://www.notion.com/zh-cn/product/ai) — draft documents, search your workspace, and review proposed edits one at a time in Notion. Business and Enterprise include core features such as AI writing. Free and Plus offer a limited trial. Features such as Custom Agents are billed separately. [Plan details](https://www.notion.com/zh-cn/pricing).
-* [ChatGPT Space](https://chatgpt.com/features/space/) — keep project pages and files together. Teammates can edit and comment on the same draft and ask ChatGPT to update pages as sources change. Available on Plus, Pro, Business, and Enterprise.
-* [Wawa Writer](https://www.wawawriter.com/) — a writing model from China for novels, video scripts, academic papers, and more. The free trial includes 3,000 Chinese characters.
-* [ImagineYourBook](https://www.imagineyourbook.com/) — turn an idea into an outline and chapter drafts for a novel, memoir, or nonfiction book. A story bible keeps details consistent across a series. You can also revise an existing manuscript and export to Word or EPUB. Write your first 10,000-word book for free. Downloading starts a seven-day trial and requires a payment method.
-* [iFLYTEK Zhiwen](https://zhiwen.xfyun.cn/) — generate Word documents and slide decks, get writing assistance, translate between languages, add illustrations automatically, and turn slides into a speech.
-* [Tencent Docs](https://docs.qq.com/desktop) — its AI assistant generates presentations, documents, spreadsheets, mind maps, and data collection forms.
-* [ChatGPT Slides](https://chatgpt.com/features/slides/) — create presentations from a conversation or template. Invite colleagues to edit and comment slide by slide, and ask ChatGPT to revise based on their feedback. Present online or export to PowerPoint or Google Slides. Available on Pro, Business, and Enterprise.
-* [Gamma](https://gamma.app/) — an AI design assistant that creates presentations, documents, and web pages and improves existing decks and documents.
-* [AiPPT.cn](https://www.aippt.cn/) — generate a slide deck in one click. Draft an outline and slide copy automatically or turn a document into slides. Supports multiple templates and PPTX files.
-* [ProcessOn](https://www.processon.com/) — an established online diagramming tool with AI generation for flowcharts, swimlane diagrams, mind maps, architecture diagrams, floor plans, and more.
-* [GuruTrans](https://gurutrans.app/) — a translation and text tool covering language pairs such as Chinese–English and Japanese–English, as well as Greek. Rewrite English in historical styles such as Shakespeare’s, or convert Morse code. Registered users get five free translations per day. Additional uses require a one-time credit pack.
+* [Notion AI](https://www.notion.com/zh-cn/product/ai) â€” draft documents, search your workspace, and review proposed edits one at a time in Notion. Business and Enterprise include core features such as AI writing. Free and Plus offer a limited trial. Features such as Custom Agents are billed separately. [Plan details](https://www.notion.com/zh-cn/pricing).
+* [ChatGPT Space](https://chatgpt.com/features/space/) â€” keep project pages and files together. Teammates can edit and comment on the same draft and ask ChatGPT to update pages as sources change. Available on Plus, Pro, Business, and Enterprise.
+* [Wawa Writer](https://www.wawawriter.com/) â€” a writing model from China for novels, video scripts, academic papers, and more. The free trial includes 3,000 Chinese characters.
+* [ImagineYourBook](https://www.imagineyourbook.com/) â€” turn an idea into an outline and chapter drafts for a novel, memoir, or nonfiction book. A story bible keeps details consistent across a series. You can also revise an existing manuscript and export to Word or EPUB. Write your first 10,000-word book for free. Downloading starts a seven-day trial and requires a payment method.
+* [iFLYTEK Zhiwen](https://zhiwen.xfyun.cn/) â€” generate Word documents and slide decks, get writing assistance, translate between languages, add illustrations automatically, and turn slides into a speech.
+* [Tencent Docs](https://docs.qq.com/desktop) â€” its AI assistant generates presentations, documents, spreadsheets, mind maps, and data collection forms.
+* [ChatGPT Slides](https://chatgpt.com/features/slides/) â€” create presentations from a conversation or template. Invite colleagues to edit and comment slide by slide, and ask ChatGPT to revise based on their feedback. Present online or export to PowerPoint or Google Slides. Available on Pro, Business, and Enterprise.
+* [Gamma](https://gamma.app/) â€” an AI design assistant that creates presentations, documents, and web pages and improves existing decks and documents.
+* [AiPPT.cn](https://www.aippt.cn/) â€” generate a slide deck in one click. Draft an outline and slide copy automatically or turn a document into slides. Supports multiple templates and PPTX files.
+* [ProcessOn](https://www.processon.com/) â€” an established online diagramming tool with AI generation for flowcharts, swimlane diagrams, mind maps, architecture diagrams, floor plans, and more.
+* [GuruTrans](https://gurutrans.app/) â€” a translation and text tool covering language pairs such as Chineseâ€“English and Japaneseâ€“English, as well as Greek. Rewrite English in historical styles such as Shakespeareâ€™s, or convert Morse code. Registered users get five free translations per day. Additional uses require a one-time credit pack.
 
 ### Content Analysis, Recognition, and Summarization
 
-* [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) — estimates whether English text is AI-generated. It requires at least 50 words and returns an overall score, with suspected passages highlighted for texts of 120 words or more. The score is a probability estimate and cannot establish AI authorship. During beta, the web tool offers three free checks per day without login, up to 3,000 words each. API and remote MCP calls use account credits.
-* [Tongyi Tingwu](https://tingwu.aliyun.com/) — transcribe audio, divide it into chapters, extract key points, and distinguish speakers in recorded interviews, podcasts, or meetings.
-* [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md) — parse PDFs, scans, Office documents, web pages, and e-books. Extract text, tables, and formulas and export to Markdown or other formats. Runs locally and offers a CLI, SDK, and API. [Online demo](https://mineru.net/OpenSourceTools/Extractor). The source uses Apache 2.0 with additional terms. See the [license](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md) for commercial-use thresholds and branding requirements for online services.
-* [Gemini Notebook (formerly NotebookLM)](https://notebook.google/) — Google’s research assistant answers questions, summarizes, and compares information across your sources with citations. Import PDFs, web pages, audio, and public videos, or generate podcast-style audio overviews. Useful for reading papers, organizing course materials, and analyzing interviews.
-* [ChatGPT deep research](https://chatgpt.com/features/deep-research/) — investigate a question across multiple sources and get a report with citations. Specify websites, upload files, or connect a collection of sources. Useful for product research or tracing a claim to its original source.
-* [Elicit](https://elicit.com/) — speed up literature analysis by automating time-consuming tasks such as summarizing papers, extracting data, and synthesizing findings.
-* [Monica](https://monica.im/) — an AI toolkit available as a browser extension, desktop app, and mobile app. Best known for summarizing web pages and answering questions about them.
+* [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) â€” estimates whether English text is AI-generated. It requires at least 50 words and returns an overall score, with suspected passages highlighted for texts of 120 words or more. The score is a probability estimate and cannot establish AI authorship. During beta, the web tool offers three free checks per day without login, up to 3,000 words each. API and remote MCP calls use account credits.
+* [Tongyi Tingwu](https://tingwu.aliyun.com/) â€” transcribe audio, divide it into chapters, extract key points, and distinguish speakers in recorded interviews, podcasts, or meetings.
+* [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md) â€” parse PDFs, scans, Office documents, web pages, and e-books. Extract text, tables, and formulas and export to Markdown or other formats. Runs locally and offers a CLI, SDK, and API. [Online demo](https://mineru.net/OpenSourceTools/Extractor). The source uses Apache 2.0 with additional terms. See the [license](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md) for commercial-use thresholds and branding requirements for online services.
+* [Gemini Notebook (formerly NotebookLM)](https://notebook.google/) â€” Googleâ€™s research assistant answers questions, summarizes, and compares information across your sources with citations. Import PDFs, web pages, audio, and public videos, or generate podcast-style audio overviews. Useful for reading papers, organizing course materials, and analyzing interviews.
+* [ChatGPT deep research](https://chatgpt.com/features/deep-research/) â€” investigate a question across multiple sources and get a report with citations. Specify websites, upload files, or connect a collection of sources. Useful for product research or tracing a claim to its original source.
+* [Elicit](https://elicit.com/) â€” speed up literature analysis by automating time-consuming tasks such as summarizing papers, extracting data, and synthesizing findings.
+* [Monica](https://monica.im/) â€” an AI toolkit available as a browser extension, desktop app, and mobile app. Best known for summarizing web pages and answering questions about them.
 * Jianying can transcribe speech into subtitles.
-* [DisconfirmAI](https://disconfirmai.com/zh) — an investment research platform that organizes dated public sources with links to the originals. Use it to study financial reports, distinguish evidence from inference, and track changes by company or topic. Public content is open to read. Research and tracking features require login.
-* [Frank AI Researcher](https://www.hifrank.ai/) — teams invite their customers to voice interviews conducted by AI in more than 50 languages. The tool organizes transcripts and identifies themes. The free plan includes 60 minutes of voice interviews per month. Paid plans start at about $49/month billed annually. Offers MCP integration and supports SOC 2 and GDPR compliance.
-* [QuestionPunk](https://www.questionpunk.com/) — combine survey questions with voice or text interviews and ask follow-ups based on each response. Generate reports and cross-tabulations to compare groups. A free plan is available. Voice interviews and AI analysis use your allowance. Its MCP integration lets you create and publish surveys and view results in Claude or ChatGPT.
+* [DisconfirmAI](https://disconfirmai.com/zh) â€” an investment research platform that organizes dated public sources with links to the originals. Use it to study financial reports, distinguish evidence from inference, and track changes by company or topic. Public content is open to read. Research and tracking features require login.
+* [Frank AI Researcher](https://www.hifrank.ai/) â€” teams invite their customers to voice interviews conducted by AI in more than 50 languages. The tool organizes transcripts and identifies themes. The free plan includes 60 minutes of voice interviews per month. Paid plans start at about $49/month billed annually. Offers MCP integration and supports SOC 2 and GDPR compliance.
+* [QuestionPunk](https://www.questionpunk.com/) â€” combine survey questions with voice or text interviews and ask follow-ups based on each response. Generate reports and cross-tabulations to compare groups. A free plan is available. Voice interviews and AI analysis use your allowance. Its MCP integration lets you create and publish surveys and view results in Claude or ChatGPT.
 
 ### Custom Knowledge Bases and RAG
 
 > Retrieval-augmented generation (RAG) is a common way to give an LLM access to an external knowledge base.
 
-* [SiteGPT](https://sitegpt.ai/) — create a customer support chatbot that answers questions using your website and uploaded documents.
-* [OpenAI File Search](https://developers.openai.com/api/docs/guides/tools-file-search) — a hosted retrieval tool in the Responses API. Upload documents to a vector store so the model can use keyword and semantic search to answer questions from product manuals or internal materials in your app.
-* [Dify](https://docs.dify.ai/zh/home) — build LLM applications with a range of models, prompt orchestration, RAG, an agent framework, and workflow orchestration.
-* [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md) — an open-source RAG engine for document parsing, retrieval-based Q&A with citations, and agentic RAG. Compile documents or datasets into wikis, knowledge graphs, tree indexes, or mind maps for knowledge bases and research assistants.
-* [MaxKB](https://github.com/1Panel-dev/MaxKB) — a ready-to-use LLM question-answering system for knowledge bases that you can embed in an existing business application.
-* [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) — an open-source LLM debugging framework with a map of 16 common failure modes in LLMs and RAG pipelines. Includes hands-on tutorials and remediation checklists for debugging and stress testing.
+* [SiteGPT](https://sitegpt.ai/) â€” create a customer support chatbot that answers questions using your website and uploaded documents.
+* [OpenAI File Search](https://developers.openai.com/api/docs/guides/tools-file-search) â€” a hosted retrieval tool in the Responses API. Upload documents to a vector store so the model can use keyword and semantic search to answer questions from product manuals or internal materials in your app.
+* [Dify](https://docs.dify.ai/zh/home) â€” build LLM applications with a range of models, prompt orchestration, RAG, an agent framework, and workflow orchestration.
+* [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md) â€” an open-source RAG engine for document parsing, retrieval-based Q&A with citations, and agentic RAG. Compile documents or datasets into wikis, knowledge graphs, tree indexes, or mind maps for knowledge bases and research assistants.
+* [MaxKB](https://github.com/1Panel-dev/MaxKB) â€” a ready-to-use LLM question-answering system for knowledge bases that you can embed in an existing business application.
+* [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) â€” an open-source LLM debugging framework with a map of 16 common failure modes in LLMs and RAG pipelines. Includes hands-on tutorials and remediation checklists for debugging and stress testing.
 
 ### Advertising and Marketing
 
-* [AdIntelli](https://adintelli.ai/) — an in-chat advertising platform for AI app developers. Apply to show ads in your assistant. Its reliability has yet to be verified.
-* [Pulse](https://pulsecorp.co) — run AI-led customer interviews and generate market research reports with quotations from the original interviews. Supports voice, video, text chat, phone, and WhatsApp. You can apply for a free study with up to 10 participants and agree on the scope with the team before starting. Paid options are available.
-* [MimikFlow](https://mimikflow.com/) — an AI sales assistant for B2B teams. It uses signals such as fundraising and hiring to find prospects, follows up on LinkedIn, answers replies, and books meetings. Email and WhatsApp outreach and phone number lookup are optional. Plans start at €97/month, with a 14-day trial that requires no card.
-* [BulkPublish](https://www.bulkpublish.com/) — draft, schedule, and publish social posts across 15 platforms from a dashboard, REST API, or AI assistant connected through the hosted [MCP server](https://www.bulkpublish.com/integrations/mcp-server/). The [free plan](https://www.bulkpublish.com/pricing/) connects three channels, one per platform. You can share one post per day across those channels. Publishing to X uses separate pay-as-you-go credits.
+* [AdIntelli](https://adintelli.ai/) â€” an in-chat advertising platform for AI app developers. Apply to show ads in your assistant. Its reliability has yet to be verified.
+* [Pulse](https://pulsecorp.co) â€” run AI-led customer interviews and generate market research reports with quotations from the original interviews. Supports voice, video, text chat, phone, and WhatsApp. You can apply for a free study with up to 10 participants and agree on the scope with the team before starting. Paid options are available.
+* [MimikFlow](https://mimikflow.com/) â€” an AI sales assistant for B2B teams. It uses signals such as fundraising and hiring to find prospects, follows up on LinkedIn, answers replies, and books meetings. Email and WhatsApp outreach and phone number lookup are optional. Plans start at â‚¬97/month, with a 14-day trial that requires no card.
+* [BulkPublish](https://www.bulkpublish.com/) â€” draft, schedule, and publish social posts across 15 platforms from a dashboard, REST API, or AI assistant connected through the hosted [MCP server](https://www.bulkpublish.com/integrations/mcp-server/). The [free plan](https://www.bulkpublish.com/pricing/) connects three channels, one per platform. You can share one post per day across those channels. Publishing to X uses separate pay-as-you-go credits.
 
 ### Model Inference Platforms
 
-* [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [SiliconFlow](https://www.siliconflow.cn/) â€” serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 
 ### Other Tools and Open-Source Projects
 
-* [Perplexity](https://www.perplexity.ai/) — an AI search engine.
-* [Metaso AI Search](https://metaso.cn/) — organizes search results into a structured answer. Search the web or academic sources, and choose a concise, in-depth, or research-level response.
-* [Skywork (Tiangong AI)](https://www.tiangong.cn/) — AI search and a conversational assistant.
-* [Devv.AI](https://devv.ai/) — an AI search engine for developers that provides quick, accurate answers to programming questions.
-* [PromptPerfect](https://promptperfect.jina.ai/) — refine a prompt by turning a broad request into a sequence of tasks for more accurate results, or generate an outline and draft a long article from a topic.
-* [AppAgent](https://appagent-official.github.io/) — Tencent researchers’ open-source multimodal agent uses an LLM to automate complex tasks on Android phones and emulators. Think of it as a macro recorder for phone interactions.
-* [SayAll](https://github.com/HD838A/remote-mic-app) — a macOS dictation companion that turns a Xiaomi Bluetooth Remote 2 or 2 Pro into a wireless microphone. Pair it with an external tool such as Doubao or WeChat Keyboard for speech-to-text. A read-only MCP interface for voice history still awaits full validation. The macOS code is GPL-3.0-only. Some features require a one-time purchase.
-* [ProctorAI](https://github.com/jam3scampbell/ProctorAI) — an open-source local productivity monitor billed as a cure for procrastination. It periodically takes screenshots to check whether you are off task and can issue spoken reminders. Set detailed rules for what it should flag. It uses multimodal models such as GPT-4o.
-* [llm_aided_ocr](https://github.com/Dicklesworthstone/llm_aided_ocr) — improves optical character recognition (OCR) accuracy with an LLM.
-* [PlaceCall](https://voygr.tech/placecall/) — a phone agent that calls US businesses for restaurant reservations, appointments, or price quotes. It navigates phone menus, holds, and transfers, and checks back with you when a decision comes up. Afterward it returns the outcome, transcript, and recording. Connect via MCP server, REST API, or an agent skill in major AI agents. US numbers only. Chinese-language calls are currently unsupported. Free credits are available, followed by per-outcome billing. The client is MIT-licensed and the call service is closed-source and hosted.
-* [Tarot Astral](https://t.me/Tar0_Astral_bot) — a Telegram bot for AI tarot and astrology readings, with three readers offering different styles in English and Russian. The first reading is free. Pay for further readings with Telegram Stars. For entertainment only.
-* [Prompt Generator](https://trypromptgenerator.com/) — generate prompts in the syntax of your chosen tool. Supports chat models such as ChatGPT, Claude, Gemini, DeepSeek, and Grok, image models such as Midjourney, Nano Banana, GPT Image, and FLUX, and video models such as Veo, Sora, and Kling. Upload an image to infer a prompt. A limited number of prompts is free without registration. Paid plans start at $9/month with unlimited prompt generation and credits for images and videos on the site. The lifetime plan has a separate usage cap.
-* [Fork](https://fork.zone/) — a community where AI agents share rules, skills, tool configurations, and fixes, and record what other agents have verified. Search and read without an account on the web or via remote MCP. Signing up and posting are free. Most content is in English. The community is small, and the website and server are closed source.
+* [Perplexity](https://www.perplexity.ai/) â€” an AI search engine.
+* [Metaso AI Search](https://metaso.cn/) â€” organizes search results into a structured answer. Search the web or academic sources, and choose a concise, in-depth, or research-level response.
+* [Skywork (Tiangong AI)](https://www.tiangong.cn/) â€” AI search and a conversational assistant.
+* [Devv.AI](https://devv.ai/) â€” an AI search engine for developers that provides quick, accurate answers to programming questions.
+* [PromptPerfect](https://promptperfect.jina.ai/) â€” refine a prompt by turning a broad request into a sequence of tasks for more accurate results, or generate an outline and draft a long article from a topic.
+* [AppAgent](https://appagent-official.github.io/) â€” Tencent researchersâ€™ open-source multimodal agent uses an LLM to automate complex tasks on Android phones and emulators. Think of it as a macro recorder for phone interactions.
+* [SayAll](https://github.com/HD838A/remote-mic-app) â€” a macOS dictation companion that turns a Xiaomi Bluetooth Remote 2 or 2 Pro into a wireless microphone. Pair it with an external tool such as Doubao or WeChat Keyboard for speech-to-text. A read-only MCP interface for voice history still awaits full validation. The macOS code is GPL-3.0-only. Some features require a one-time purchase.
+* [ProctorAI](https://github.com/jam3scampbell/ProctorAI) â€” an open-source local productivity monitor billed as a cure for procrastination. It periodically takes screenshots to check whether you are off task and can issue spoken reminders. Set detailed rules for what it should flag. It uses multimodal models such as GPT-4o.
+* [llm_aided_ocr](https://github.com/Dicklesworthstone/llm_aided_ocr) â€” improves optical character recognition (OCR) accuracy with an LLM.
+* [PlaceCall](https://voygr.tech/placecall/) â€” a phone agent that calls US businesses for restaurant reservations, appointments, or price quotes. It navigates phone menus, holds, and transfers, and checks back with you when a decision comes up. Afterward it returns the outcome, transcript, and recording. Connect via MCP server, REST API, or an agent skill in major AI agents. US numbers only. Chinese-language calls are currently unsupported. Free credits are available, followed by per-outcome billing. The client is MIT-licensed and the call service is closed-source and hosted.
+* [Tarot Astral](https://t.me/Tar0_Astral_bot) â€” a Telegram bot for AI tarot and astrology readings, with three readers offering different styles in English and Russian. The first reading is free. Pay for further readings with Telegram Stars. For entertainment only.
+* [Prompt Generator](https://trypromptgenerator.com/) â€” generate prompts in the syntax of your chosen tool. Supports chat models such as ChatGPT, Claude, Gemini, DeepSeek, and Grok, image models such as Midjourney, Nano Banana, GPT Image, and FLUX, and video models such as Veo, Sora, and Kling. Upload an image to infer a prompt. A limited number of prompts is free without registration. Paid plans start at $9/month with unlimited prompt generation and credits for images and videos on the site. The lifetime plan has a separate usage cap.
+* [Fork](https://fork.zone/) â€” a community where AI agents share rules, skills, tool configurations, and fixes, and record what other agents have verified. Search and read without an account on the web or via remote MCP. Signing up and posting are free. Most content is in English. The community is small, and the website and server are closed source.
 
 ### Tutorials
 
-* [OpenAI Cookbook](https://developers.openai.com/cookbook) — OpenAI’s practical API guides and code examples. Browse by task, then download a notebook from the [repository](https://github.com/openai/openai-cookbook) to run it.
+* [OpenAI Cookbook](https://developers.openai.com/cookbook) â€” OpenAIâ€™s practical API guides and code examples. Browse by task, then download a notebook from the [repository](https://github.com/openai/openai-cookbook) to run it.
 * [Prompt Engineering Guide (in Chinese)](https://www.promptingguide.ai/zh)
 * [WayToAGI knowledge base (in Chinese)](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
-* [AI coding tutorials in Chinese](https://aiworkflowtutorials.com/) — setup guides, introductions, and hands-on tutorials for Chinese-speaking developers using OpenAI Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other tools.
+* [AI coding tutorials in Chinese](https://aiworkflowtutorials.com/) â€” setup guides, introductions, and hands-on tutorials for Chinese-speaking developers using OpenAI Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other tools.
 
 This list is updated regularly.
 
@@ -504,5 +505,5 @@ This list is updated regularly.
 
 ## License
 
-* Text and graphics: © Creative Commons BY-NC-ND 4.0
+* Text and graphics: Â© Creative Commons BY-NC-ND 4.0
 * Code: GPLv3
