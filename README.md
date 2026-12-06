@@ -13,6 +13,8 @@ A curated guide to using and building with AI, covering large language models (L
 
 > 🔍 Press Ctrl+F or ⌘F to find a model, tool, or topic on this page.<br>
 > 💡 Bookmark this guide for reference. We update it regularly.
+	* [DidItReset](https://diditreset.com/) — a free, no-signup website that tracks verified global OpenAI Codex usage-limit resets and banked resets, and publishes a 24/48-hour reset forecast plus a personal weekly-reset countdown.
+
 
 
 
